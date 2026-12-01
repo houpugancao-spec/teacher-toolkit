@@ -37,26 +37,43 @@ window.CATALOG = {
               ]},
               { name:"阅读加写作", ico:"📖", sections:[
                 { id:"t1-wk1-7", n:4, title:"阅读 · 新学校的第一天", url:"units/t1-wk1/7.html", ready:true,
-                  tags:["阅读","日记","记叙文","生词","阅读理解","审题"] },
-                { id:"t1-wk1-8", n:5, title:"范文词句 · 认识新同学", url:"units/t1-wk1/8.html", ready:true,
-                  tags:["范文","词卡","句式","既…又…","难道","果然","结构"] }
+                  tags:["阅读","日记","记叙文","生词","阅读理解","审题"] }
               ]},
               { name:"口语", ico:"🗣️", sections:[
-                { id:"t1-wk1-5", n:6, title:"介绍自己 · 新朋友见面", url:"units/t1-wk1/5.html", ready:true,
+                { id:"t1-wk1-5", n:5, title:"介绍自己 · 新朋友见面", url:"units/t1-wk1/5.html", ready:true,
                   tags:["口语","介绍自己","新朋友见面","对话"] }
               ]},
               // 12-01 用户定：原「本周大纲字」降一级，组改名「话题基础知识」，仍放最后
               { name:"话题基础知识", ico:"🧱", sections:[
-                { id:"t1-wk1-6", n:7, title:"大纲生字 · 67 字 74 张卡", url:"units/t1-wk1/6.html", ready:true,
+                { id:"t1-wk1-6", n:6, title:"大纲生字 · 67 字 74 张卡", url:"units/t1-wk1/6.html", ready:true,
                   tags:["大纲字","字卡","姓名","国籍","学校","爱好"] },
-                { id:"t1-wk1-9", n:8, title:"常用词汇 · 自我介绍", url:"units/t1-wk1/9.html", ready:true,
+                { id:"t1-wk1-9", n:7, title:"常用词汇 · 自我介绍", url:"units/t1-wk1/9.html", ready:true,
                   tags:["词卡","性格","爱好","兴趣","华裔","移民","选词填空"] },
-                { id:"t1-wk1-10", n:9, title:"常用句型表达 · 自我介绍", url:"units/t1-wk1/10.html", ready:true,
+                { id:"t1-wk1-10", n:8, title:"常用句型表达 · 自我介绍", url:"units/t1-wk1/10.html", ready:true,
                   tags:["句型","关联词","语序","俗语","名言","万事开头难"] }
               ]}
             ]},
-            { id:"t1-wk2", no:"WK2", title:"家人" },
-            { id:"t1-wk3", no:"WK3" }, { id:"t1-wk4", no:"WK4" }, { id:"t1-wk5", no:"WK5" },
+            // 12-01 用户定：一个话题两周 → WK2 = 自我介绍的完成与测验（🔒 内容在 Supabase vce_lessons，tier prep）；「家人」挪到 WK3
+            { id:"t1-wk2", no:"WK2", title:"自我介绍 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t1-wk2-1", n:1, title:"Text 4 · 新同学自我介绍", url:"units/protected/index.html?id=t1-wk2-1", ready:true,
+                  tags:["听力","原文填空","跟读"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t1-wk2-2", n:2, title:"听写 · 自我介绍", url:"units/protected/index.html?id=t1-wk2-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              // 12-01 用户：WK1 的「范文词句 · 认识新同学」移到这里（口语先放着，用户再定）
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t1-wk2-3", n:3, title:"范文词句 · 认识新同学", url:"units/protected/index.html?id=t1-wk2-3", ready:true,
+                  tags:["范文","词卡","结构内容","语言表达","既…又…","难道","果然"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t1-wk2-4", n:4, title:"基础知识测验 · 自我介绍", url:"units/protected/index.html?id=t1-wk2-4", ready:true,
+                  tags:["测验","拼音","词义","关联词","语序"] }
+              ]}
+            ]},
+            { id:"t1-wk3", no:"WK3", title:"家人" }, { id:"t1-wk4", no:"WK4" }, { id:"t1-wk5", no:"WK5" },
             { id:"t1-wk6", no:"WK6" }, { id:"t1-wk7", no:"WK7" }, { id:"t1-wk8", no:"WK8" }, { id:"t1-wk9", no:"WK9" }
           ]
         },
