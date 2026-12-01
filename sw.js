@@ -1,7 +1,7 @@
 /* Service Worker —— 离线缓存
    缓存网页+资源+音频，学生在线打开一次后即可离线做题。
    加新单元后请把 CACHE 版本号 +1（触发更新）。 */
-const CACHE = "vce-zhongwen-v93";
+const CACHE = "vce-zhongwen-v94";
 const CORE = [
   "./", "./index.html", "./teacher.html", "./login.html", "./manifest.json", "./icon.svg",
   "./assets/icons/icon-192.png", "./assets/icons/icon-512.png",
@@ -358,7 +358,13 @@ self.addEventListener("fetch", e => {
   const save = res => { const c = res.clone(); caches.open(CACHE).then(x => x.put(req, c)); return res; };
 
   if (netFirst) {
-    e.respondWith(fetch(req).then(save).catch(() => caches.match(req)));
+    // 2026-12-01：GitHub Pages 给网页 max-age=600，浏览器 10 分钟内直接用旧副本 → 刚发布的改动学生刷新也看不到。
+    // 改成每次向服务器确认（no-cache：没变就回 304，几乎不费流量）；离线照旧用缓存。
+    // navigate 请求不能带 init 重建，所以用网址另发；万一被重定向，退回原请求（导航不接受 redirected 响应）
+    const net = req.mode === "navigate"
+      ? fetch(req.url, { cache: "no-cache", credentials: "same-origin" }).then(r => r.redirected ? fetch(req) : r)
+      : fetch(req, { cache: "no-cache" });
+    e.respondWith(net.then(save).catch(() => caches.match(req)));
   } else {
     e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(save)));
   }
