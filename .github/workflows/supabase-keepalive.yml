@@ -1,7 +1,9 @@
 # Supabase 保活：免费版项目 7 天没有活动会被暂停（寒暑假学生不上线时尤其容易）。
 # 每周日、周三各访问一次 VCE 项目（最长间隔 4 天）：登录服务健康检查 + 一次只读数据库查询。
 # 用的是网站里本来就公开的 key；行级权限挡住内容，只返回空列表，不读也不改任何数据。
-# 请求失败（如项目已被暂停）这次运行会标红，GitHub 会发邮件提醒，去 Supabase 后台点 Restore 即可。
+# 出问题时这次运行标红，GitHub 发邮件提醒：
+#   ① 访问失败（如项目已被暂停）→ 去 Supabase 后台点 Restore project
+#   ② 预警：仓库满 45 天没提交（满 60 天 GitHub 会停用定时任务）→ 随便提交一次即可
 name: Supabase keep-alive
 
 on:
@@ -26,9 +28,22 @@ jobs:
           echo "auth health: $code"
           test "$code" = "200"
       - name: 只读数据库查询
+        if: always()          # 上一步失败也照样查，保活优先
         run: |
           code=$(curl -s -o /dev/null -w "%{http_code}" \
             -H "apikey: $SUPABASE_KEY" -H "Authorization: Bearer $SUPABASE_KEY" \
             "$SUPABASE_URL/rest/v1/vce_lessons?select=id&limit=1")
           echo "rest query: $code"
           test "$code" = "200"
+      - name: 预警：仓库多久没提交（满 60 天 GitHub 会停用定时任务）
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh api "repos/${{ github.repository }}/commits?per_page=1" --jq '.[0].commit.committer.date')
+          days=$(( ( $(date -u +%s) - $(date -u -d "$last" +%s) ) / 86400 ))
+          echo "上次提交：$last（$days 天前）"
+          if [ "$days" -ge 45 ]; then
+            echo "::error::课件站已 $days 天没有提交，满 60 天 GitHub 会停用这个保活任务。随便提交一次即可（或到 Actions 页面重新启用）。"
+            exit 1
+          fi
