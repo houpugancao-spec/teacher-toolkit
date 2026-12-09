@@ -100,7 +100,14 @@ window.CATALOG = {
                   tags:["句型","关联词","量词","改错","俗语","家和万事兴"] }
               ]}
             ]},
-            { id:"t1-wk4", no:"WK4" }, { id:"t1-wk5", no:"WK5" },
+            // 12-09 用户定：WK4 = 家人的完成与测验（照 WK2）；先上第 3 页范文词句，Text 4 / 听写 / 测验 以后补；🔒 Supabase t1-wk4-N
+            { id:"t1-wk4", no:"WK4", title:"家人 · 完成与测验", groups:[
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t1-wk4-3", n:3, title:"范文词句 · 我们家的海边一日", url:"units/protected/index.html?id=t1-wk4-3", ready:true,
+                  tags:["范文","词卡","结构内容","细节描写","感官","修辞","语言表达","不是…就是…","家和万事兴"] }
+              ]}
+            ]},
+            { id:"t1-wk5", no:"WK5" },
             { id:"t1-wk6", no:"WK6" }, { id:"t1-wk7", no:"WK7" }, { id:"t1-wk8", no:"WK8" }, { id:"t1-wk9", no:"WK9" }
           ]
         },
