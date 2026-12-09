@@ -177,6 +177,11 @@ audio{width:100%;margin:4px 0 10px;height:40px}
   background:#fff8ec;color:#8a5200;font-weight:600;font-size:15px;text-decoration:none}
 .demo-banner small{display:block;font-weight:400;font-size:12.5px;color:#a06a1c;margin-top:2px}
 .reading .rd-p{margin:0 0 12px;text-indent:2em}
+/* 2026-12-09 博客等格式：居中（标题、作者）/ 不缩进 / 小字灰色（网址、点赞评论转发）/ 一行两端（博客名 … 日期） */
+.reading .rd-c{text-align:center;text-indent:0}
+.reading .rd-n{text-indent:0}
+.reading .rd-meta{text-indent:0;font-size:13px;line-height:1.6;color:#888;margin-bottom:6px;word-break:break-all}
+.reading .rd-row{display:flex;justify-content:space-between;gap:12px;text-indent:0}
 .reading .dl{margin:0 0 10px}
 .reading .dl .who{color:var(--blue-d);margin-right:2px}
 .wd{cursor:pointer;text-decoration:none;border-bottom:2px solid #f0c674;padding:0 1px;transition:.15s}

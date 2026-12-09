@@ -73,7 +73,34 @@ window.CATALOG = {
                   tags:["测验","拼音","词义","关联词","语序"] }
               ]}
             ]},
-            { id:"t1-wk3", no:"WK3", title:"家人" }, { id:"t1-wk4", no:"WK4" }, { id:"t1-wk5", no:"WK5" },
+            // 12-09 用户定：WK3「家人」= 学 + 准备（博客、记叙文）；🔒 内容在 Supabase vce_lessons t1-wk3-1…8，tier prep
+            { id:"t1-wk3", no:"WK3", title:"家人", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t1-wk3-1", n:1, title:"Text 1 · 看全家福聊家人", url:"units/protected/index.html?id=t1-wk3-1", ready:true,
+                  tags:["听力","家人","全家福","职业","外貌","词卡","跟读"] },
+                { id:"t1-wk3-2", n:2, title:"Text 2 · 给外婆打电话", url:"units/protected/index.html?id=t1-wk3-2", ready:true,
+                  tags:["听力","外婆","打电话","退休","词卡","跟读"] },
+                { id:"t1-wk3-3", n:3, title:"Text 3 · 安娜的语音留言：我家的小狗", url:"units/protected/index.html?id=t1-wk3-3", ready:true,
+                  tags:["听力","宠物","小狗","语音留言","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t1-wk3-4", n:4, title:"阅读 · 奶奶的八十岁生日", url:"units/protected/index.html?id=t1-wk3-4", ready:true,
+                  tags:["阅读","博客","记叙文","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t1-wk3-5", n:5, title:"介绍家人 · 看全家福", url:"units/protected/index.html?id=t1-wk3-5", ready:true,
+                  tags:["口语","介绍家人","介绍宠物","对话"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t1-wk3-6", n:6, title:"大纲生字 · 37 字 43 张卡 + 22 个称谓", url:"units/protected/index.html?id=t1-wk3-6", ready:true,
+                  tags:["大纲字","字卡","职业","外貌","性格","宠物","亲属称谓"] },
+                { id:"t1-wk3-7", n:7, title:"常用词汇 · 家人", url:"units/protected/index.html?id=t1-wk3-7", ready:true,
+                  tags:["词卡","家庭成员","称呼","职业","外貌","性格","宠物","选词填空"] },
+                { id:"t1-wk3-8", n:8, title:"常用句型表达 · 家人", url:"units/protected/index.html?id=t1-wk3-8", ready:true,
+                  tags:["句型","关联词","量词","改错","俗语","家和万事兴"] }
+              ]}
+            ]},
+            { id:"t1-wk4", no:"WK4" }, { id:"t1-wk5", no:"WK5" },
             { id:"t1-wk6", no:"WK6" }, { id:"t1-wk7", no:"WK7" }, { id:"t1-wk8", no:"WK8" }, { id:"t1-wk9", no:"WK9" }
           ]
         },

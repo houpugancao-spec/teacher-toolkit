@@ -109,9 +109,12 @@
     const paras = (s.paras||[]).map(p=>{
       const role = (p&&p.role)!=null ? p.role : null;
       const t = typeof p==="string" ? p : (p.t||"");
+      // k（2026-12-09，博客等格式）：c=居中 n=不缩进 meta=小字灰色不缩进；t2=同一行靠右的字（博客名 … 日期）
+      const k = (p&&p.k) ? " rd-"+p.k : "";
+      const t2 = (p&&p.t2) ? `<span class="rd-r">${linkify(p.t2)}</span>` : "";
       return role!=null
         ? `<p class="dl"><b class="who">${esc(role)}：</b>${linkify(t)}</p>`
-        : `<p class="rd-p">${linkify(t)}</p>`;
+        : `<p class="rd-p${k}${t2?" rd-row":""}">${t2?`<span>${linkify(t)}</span>`+t2:linkify(t)}</p>`;
     }).join("");
     const txt = `<div class="rd-body">${paras}</div><div class="hint">👆 有下划线的词可以点，看解释、听读音 · Tap underlined words</div>`;
     // fold:true（2026-11-23，10 年级听力）：原文默认收起，学生听录音时自己选看不看；没设的旧区块不变
