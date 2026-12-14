@@ -119,7 +119,33 @@ window.CATALOG = {
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
             ]},
-            { id:"t1-wk5", no:"WK5" },
+            // 12-13 用户定：WK5「学校生活」= 学 + 准备（日记、记叙文）；🔒 内容在 Supabase vce_lessons t1-wk5-1…8，tier prep
+            { id:"t1-wk5", no:"WK5", title:"学校生活", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t1-wk5-1", n:1, title:"Text 1 · 新学期的课表", url:"units/protected/index.html?id=t1-wk5-1", ready:true,
+                  tags:["听力","课表","科目","食堂","操场","词卡","跟读"] },
+                { id:"t1-wk5-2", n:2, title:"Text 2 · 明年选什么课", url:"units/protected/index.html?id=t1-wk5-2", ready:true,
+                  tags:["听力","选修课","历史","地理","将来","词卡","跟读"] },
+                { id:"t1-wk5-3", n:3, title:"Text 3 · 李老师的语音留言：明天的课有变化", url:"units/protected/index.html?id=t1-wk5-3", ready:true,
+                  tags:["听力","语音留言","实验室","推迟","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t1-wk5-4", n:4, title:"阅读 · 林小雨的日记：忙碌的一天", url:"units/protected/index.html?id=t1-wk5-4", ready:true,
+                  tags:["阅读","日记","记叙文","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t1-wk5-5", n:5, title:"介绍我的学校生活", url:"units/protected/index.html?id=t1-wk5-5", ready:true,
+                  tags:["口语","课表","最喜欢的科目","我的一天","对话"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t1-wk5-6", n:6, title:"大纲生字 · SL 53 字 + SLA 17 字*", url:"units/protected/index.html?id=t1-wk5-6", ready:true,
+                  tags:["大纲字","字卡","SLA","科目","时间","学校","功课","感受"] },
+                { id:"t1-wk5-7", n:7, title:"常用词汇 · 学校生活", url:"units/protected/index.html?id=t1-wk5-7", ready:true,
+                  tags:["词卡","科目","课表","学校设施","功课","老师同学","校规","感受","选词填空"] },
+                { id:"t1-wk5-8", n:8, title:"常用句型表达 · 学校生活", url:"units/protected/index.html?id=t1-wk5-8", ready:true,
+                  tags:["句型","比较句","越…越…","量词","改错","俗语","熟能生巧"] }
+              ]}
+            ]},
             { id:"t1-wk6", no:"WK6" }, { id:"t1-wk7", no:"WK7" }, { id:"t1-wk8", no:"WK8" }, { id:"t1-wk9", no:"WK9" }
           ]
         },
