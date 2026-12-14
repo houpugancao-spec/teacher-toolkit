@@ -146,7 +146,26 @@ window.CATALOG = {
                   tags:["句型","比较句","越…越…","量词","改错","俗语","熟能生巧"] }
               ]}
             ]},
-            { id:"t1-wk6", no:"WK6" }, { id:"t1-wk7", no:"WK7" }, { id:"t1-wk8", no:"WK8" }, { id:"t1-wk9", no:"WK9" }
+            // 12-14：WK6 = 学校生活的完成与测验（照 WK4）；🔒 Supabase t1-wk6-N
+            { id:"t1-wk6", no:"WK6", title:"学校生活 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t1-wk6-1", n:1, title:"Text 4 · 王明介绍学校生活", url:"units/protected/index.html?id=t1-wk6-1", ready:true,
+                  tags:["听力","原文填空","跟读","学校生活"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t1-wk6-2", n:2, title:"听写 · 学校生活", url:"units/protected/index.html?id=t1-wk6-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t1-wk6-3", n:3, title:"范文词句 · 难忘的一节科学课", url:"units/protected/index.html?id=t1-wk6-3", ready:true,
+                  tags:["范文","日记","词卡","结构内容","细节描写","感官","修辞","语言表达","刚…就…","百闻不如一见"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t1-wk6-4", n:4, title:"基础知识测验 · 学校生活", url:"units/protected/index.html?id=t1-wk6-4", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
+            ]},
+            { id:"t1-wk7", no:"WK7" }, { id:"t1-wk8", no:"WK8" }, { id:"t1-wk9", no:"WK9" }
           ]
         },
         { id:"y10-t2", no:"T2", title:"第二学期", weeks:[] },
