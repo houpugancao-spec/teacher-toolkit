@@ -210,7 +210,26 @@ window.CATALOG = {
                 { id:"t1-wk8-4", n:4, title:"基础知识测验 · 课外活动", url:"units/protected/index.html?id=t1-wk8-4", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
-            ]}, { id:"t1-wk9", no:"WK9" }
+            ]},
+            // 12-15：WK9 = 复习 + T1 小测 + 基础字（最基础的字不占每周名额，放每学期 WK9）；🔒 Supabase t1-wk9-1…5，tier prep
+            { id:"t1-wk9", no:"WK9", title:"复习 + T1 小测", groups:[
+              { name:"复习", ico:"📚", sections:[
+                { id:"t1-wk9-1", n:1, title:"格式复习 · 日记 / 博客 / 文章", url:"units/protected/index.html?id=t1-wk9-1", ready:true,
+                  tags:["复习","格式","日记","博客","文章","记叙文"] },
+                { id:"t1-wk9-2", n:2, title:"T1 词汇句型大复习", url:"units/protected/index.html?id=t1-wk9-2", ready:true,
+                  tags:["复习","词卡","选词填空","句型"] }
+              ]},
+              { name:"小测", ico:"📝", sections:[
+                { id:"t1-wk9-3", n:3, title:"T1 小测（50 分）", url:"units/protected/index.html?id=t1-wk9-3", ready:true,
+                  tags:["测验","听力","阅读","博客","拼音","词义","句型","语序","俗语"] }
+              ]},
+              { name:"基础字", ico:"🔤", sections:[
+                { id:"t1-wk9-4", n:4, title:"基础字（一）· 人称 · 疑问 · 小词", url:"units/protected/index.html?id=t1-wk9-4", ready:true,
+                  tags:["大纲生字","基础字","字卡"] },
+                { id:"t1-wk9-5", n:5, title:"基础字（二）· 方位 · 动作 · 多少", url:"units/protected/index.html?id=t1-wk9-5", ready:true,
+                  tags:["大纲生字","基础字","字卡"] }
+              ]}
+            ]}
           ]
         },
         { id:"y10-t2", no:"T2", title:"第二学期", weeks:[] },
