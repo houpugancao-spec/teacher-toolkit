@@ -165,7 +165,34 @@ window.CATALOG = {
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
             ]},
-            { id:"t1-wk7", no:"WK7" }, { id:"t1-wk8", no:"WK8" }, { id:"t1-wk9", no:"WK9" }
+            // 12-15 用户定：WK7「课外活动」= 学 + 准备（听说练课外活动、读写练想象作文「十年后的学校」）；🔒 Supabase t1-wk7-1…8，tier prep
+            { id:"t1-wk7", no:"WK7", title:"课外活动", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t1-wk7-1", n:1, title:"Text 1 · 课外活动报名日", url:"units/protected/index.html?id=t1-wk7-1", ready:true,
+                  tags:["听力","课外活动","俱乐部","报名","词卡","跟读"] },
+                { id:"t1-wk7-2", n:2, title:"Text 2 · 校报采访：篮球队得了第一名", url:"units/protected/index.html?id=t1-wk7-2", ready:true,
+                  tags:["听力","采访","篮球队","比赛","训练","词卡","跟读"] },
+                { id:"t1-wk7-3", n:3, title:"Text 3 · 张老师的广播：这个星期的课外活动有变化", url:"units/protected/index.html?id=t1-wk7-3", ready:true,
+                  tags:["听力","广播","通知","取消","做义工","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t1-wk7-4", n:4, title:"阅读 · 林小雨的想象作文：2036年的一个星期六", url:"units/protected/index.html?id=t1-wk7-4", ready:true,
+                  tags:["阅读","想象作文","记叙文","十年后的学校","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t1-wk7-5", n:5, title:"介绍我的课外活动 · 想象十年后的学校", url:"units/protected/index.html?id=t1-wk7-5", ready:true,
+                  tags:["口语","课外活动","俱乐部","对话","想象","将来"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t1-wk7-6", n:6, title:"大纲生字 · SL 28 字 + SLA 12 字*", url:"units/protected/index.html?id=t1-wk7-6", ready:true,
+                  tags:["大纲字","字卡","SLA","活动","运动","表演","将来"] },
+                { id:"t1-wk7-7", n:7, title:"常用词汇 · 课外活动", url:"units/protected/index.html?id=t1-wk7-7", ready:true,
+                  tags:["词卡","俱乐部","运动","频率","表演","得奖","收获","想象未来","做好事","选词填空"] },
+                { id:"t1-wk7-8", n:8, title:"常用句型表达 · 课外活动", url:"units/protected/index.html?id=t1-wk7-8", ready:true,
+                  tags:["句型","次数","只有…才…","变得","改错","俗语","生命在于运动"] }
+              ]}
+            ]},
+            { id:"t1-wk8", no:"WK8" }, { id:"t1-wk9", no:"WK9" }
           ]
         },
         { id:"y10-t2", no:"T2", title:"第二学期", weeks:[] },
