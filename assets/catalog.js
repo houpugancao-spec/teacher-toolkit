@@ -192,7 +192,25 @@ window.CATALOG = {
                   tags:["句型","次数","只有…才…","变得","改错","俗语","生命在于运动"] }
               ]}
             ]},
-            { id:"t1-wk8", no:"WK8" }, { id:"t1-wk9", no:"WK9" }
+            // 12-15：WK8 = 课外活动的完成与测验（照 WK6）；🔒 Supabase t1-wk8-N
+            { id:"t1-wk8", no:"WK8", title:"课外活动 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t1-wk8-1", n:1, title:"Text 4 · 安娜介绍课外活动", url:"units/protected/index.html?id=t1-wk8-1", ready:true,
+                  tags:["听力","原文填空","跟读","课外活动"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t1-wk8-2", n:2, title:"听写 · 课外活动", url:"units/protected/index.html?id=t1-wk8-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t1-wk8-3", n:3, title:"范文词句 · 十年后的学校", url:"units/protected/index.html?id=t1-wk8-3", ready:true,
+                  tags:["范文","想象作文","词卡","结构内容","细节描写","语言表达","一…就…","有的…有的…还有…","要是…就好了"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t1-wk8-4", n:4, title:"基础知识测验 · 课外活动", url:"units/protected/index.html?id=t1-wk8-4", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
+            ]}, { id:"t1-wk9", no:"WK9" }
           ]
         },
         { id:"y10-t2", no:"T2", title:"第二学期", weeks:[] },
