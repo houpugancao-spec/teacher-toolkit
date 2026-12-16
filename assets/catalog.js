@@ -232,7 +232,37 @@ window.CATALOG = {
             ]}
           ]
         },
-        { id:"y10-t2", no:"T2", title:"第二学期", weeks:[] },
+        // T2 起（12-17）：脚本 2026_claude_VCEteaching\06_Scripts\y10_u2_yinshi\；🔒 内容在 Supabase vce_lessons t2-wkN-M，tier prep
+        { id:"y10-t2", no:"T2", title:"第二学期", weeks:[
+            // 12-17：WK1「一日三餐与中国菜」= 学 + 准备（说明文、期刊文章）；🔒 Supabase t2-wk1-1…8
+            { id:"t2-wk1", no:"WK1", title:"一日三餐与中国菜", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t2-wk1-1", n:1, title:"Text 1 · 中国人的一日三餐", url:"units/protected/index.html?id=t2-wk1-1", ready:true,
+                  tags:["听力","一日三餐","早饭","主食","南方北方","词卡","跟读"] },
+                { id:"t2-wk1-2", n:2, title:"Text 2 · 在中餐馆点菜", url:"units/protected/index.html?id=t2-wk1-2", ready:true,
+                  tags:["听力","中餐馆","点菜","菜单","买单","词卡","跟读"] },
+                { id:"t2-wk1-3", n:3, title:"Text 3 · 李老师的通知：学校中国美食节", url:"units/protected/index.html?id=t2-wk1-3", ready:true,
+                  tags:["听力","通知","美食节","包饺子比赛","小吃","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t2-wk1-4", n:4, title:"北方人最爱的饺子", url:"units/protected/index.html?id=t2-wk1-4", ready:true,
+                  tags:["阅读","期刊文章","说明文","饺子","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t2-wk1-5", n:5, title:"说说一日三餐和中国菜", url:"units/protected/index.html?id=t2-wk1-5", ready:true,
+                  tags:["口语","一日三餐","点菜","介绍一道菜","对话"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t2-wk1-6", n:6, title:"大纲生字 · SL 38 字 + SLA 10 字*", url:"units/protected/index.html?id=t2-wk1-6", ready:true,
+                  tags:["大纲字","字卡","SLA","食物","颜色","味道","方位","比较"] },
+                { id:"t2-wk1-7", n:7, title:"常用词汇 · 饮食", url:"units/protected/index.html?id=t2-wk1-7", ready:true,
+                  tags:["词卡","一日三餐","主食","水果饮料","味道","做菜","餐馆","中国菜","选词填空"] },
+                { id:"t2-wk1-8", n:8, title:"常用句型表达 · 饮食", url:"units/protected/index.html?id=t2-wk1-8", ready:true,
+                  tags:["句型","以…为主","…之一","把字句","量词","改错","俗语","民以食为天"] }
+              ]}
+            ]}
+          ]
+        },
         { id:"y10-t3", no:"T3", title:"第三学期", weeks:[] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
         {
