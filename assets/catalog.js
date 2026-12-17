@@ -260,6 +260,27 @@ window.CATALOG = {
                 { id:"t2-wk1-8", n:8, title:"常用句型表达 · 饮食", url:"units/protected/index.html?id=t2-wk1-8", ready:true,
                   tags:["句型","以…为主","…之一","把字句","量词","改错","俗语","民以食为天"] }
               ]}
+            ]},
+            // 12-17：WK2「一日三餐与中国菜 · 完成与测验」；🔒 Supabase t2-wk2-1…5
+            { id:"t2-wk2", no:"WK2", title:"一日三餐与中国菜 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t2-wk2-1", n:1, title:"Text 4 · 安娜谈学校的中国美食节", url:"units/protected/index.html?id=t2-wk2-1", ready:true,
+                  tags:["听力","原文填空","跟读","美食节","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t2-wk2-2", n:2, title:"听写 · 饮食", url:"units/protected/index.html?id=t2-wk2-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t2-wk2-3", n:3, title:"看材料写作 · 中国小吃", url:"units/protected/index.html?id=t2-wk2-3", ready:true,
+                  tags:["看材料写作","说明文","期刊文章","审题","记叙变说明","提纲","小吃"] },
+                { id:"t2-wk2-4", n:4, title:"范文词句 · 西红柿炒鸡蛋", url:"units/protected/index.html?id=t2-wk2-4", ready:true,
+                  tags:["范文","说明文","总分总","说明方法","客观","词卡","色香味俱全","老少咸宜"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t2-wk2-5", n:5, title:"基础知识测验 · 饮食", url:"units/protected/index.html?id=t2-wk2-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
           ]
         },
