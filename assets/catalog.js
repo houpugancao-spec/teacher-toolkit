@@ -308,6 +308,27 @@ window.CATALOG = {
                 { id:"t2-wk3-8", n:8, title:"常用句型表达 · 健康", url:"units/protected/index.html?id=t2-wk3-8", ready:true,
                   tags:["句型","应该","最好","调查显示","由此可见","在…方面","既…又…","改错","俗语","病从口入"] }
               ]}
+            ]},
+            // 12-18：WK4「健康的生活习惯 · 完成与测验」；🔒 Supabase t2-wk4-1…5
+            { id:"t2-wk4", no:"WK4", title:"健康的生活习惯 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t2-wk4-1", n:1, title:"Text 4 · 王明谈自己生活习惯的变化", url:"units/protected/index.html?id=t2-wk4-1", ready:true,
+                  tags:["听力","原文填空","跟读","生活习惯","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t2-wk4-2", n:2, title:"听写 · 健康", url:"units/protected/index.html?id=t2-wk4-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t2-wk4-3", n:3, title:"看材料写作 · 健康的生活习惯", url:"units/protected/index.html?id=t2-wk4-3", ready:true,
+                  tags:["看材料写作","说明文","期刊文章","审题","记叙变说明","提纲","好习惯"] },
+                { id:"t2-wk4-4", n:4, title:"范文词句 · 中学生的健康生活习惯", url:"units/protected/index.html?id=t2-wk4-4", ready:true,
+                  tags:["范文","说明文","总分总","说明方法","客观","词卡","设问","俗话说"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t2-wk4-5", n:5, title:"基础知识测验 · 健康", url:"units/protected/index.html?id=t2-wk4-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
           ]
         },
