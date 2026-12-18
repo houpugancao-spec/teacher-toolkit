@@ -274,8 +274,8 @@ window.CATALOG = {
               { name:"写作", ico:"✍️", sections:[
                 { id:"t2-wk2-3", n:3, title:"看材料写作 · 中国小吃", url:"units/protected/index.html?id=t2-wk2-3", ready:true,
                   tags:["看材料写作","说明文","期刊文章","审题","记叙变说明","提纲","小吃"] },
-                { id:"t2-wk2-4", n:4, title:"范文词句 · 西红柿炒鸡蛋", url:"units/protected/index.html?id=t2-wk2-4", ready:true,
-                  tags:["范文","说明文","总分总","说明方法","客观","词卡","色香味俱全","老少咸宜"] }
+                { id:"t2-wk2-4", n:4, title:"范文词句 · 中国小吃", url:"units/protected/index.html?id=t2-wk2-4", ready:true,
+                  tags:["范文","说明文","期刊文章","总分总","说明方法","客观","词卡","小吃","民以食为天"] }
               ]},
               { name:"测验", ico:"📝", sections:[
                 { id:"t2-wk2-5", n:5, title:"基础知识测验 · 饮食", url:"units/protected/index.html?id=t2-wk2-5", ready:true,
