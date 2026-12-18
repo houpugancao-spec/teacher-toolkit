@@ -281,6 +281,33 @@ window.CATALOG = {
                 { id:"t2-wk2-5", n:5, title:"基础知识测验 · 饮食", url:"units/protected/index.html?id=t2-wk2-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-18：WK3「健康的生活习惯」= 学 + 准备（说明文、报告·调查报告）；🔒 Supabase t2-wk3-1…8
+            { id:"t2-wk3", no:"WK3", title:"健康的生活习惯", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t2-wk3-1", n:1, title:"Text 1 · 张医生的健康讲座", url:"units/protected/index.html?id=t2-wk3-1", ready:true,
+                  tags:["听力","健康","早饭","运动","睡眠","手机","医务室","词卡","跟读"] },
+                { id:"t2-wk3-2", n:2, title:"Text 2 · 王明感冒了", url:"units/protected/index.html?id=t2-wk3-2", ready:true,
+                  tags:["听力","看病","感冒","发烧","量体温","吃药","词卡","跟读"] },
+                { id:"t2-wk3-3", n:3, title:"Text 3 · 我们班的健康调查", url:"units/protected/index.html?id=t2-wk3-3", ready:true,
+                  tags:["听力","调查","问卷","百分之","平均","建议","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t2-wk3-4", n:4, title:"中学生的睡眠情况", url:"units/protected/index.html?id=t2-wk3-4", ready:true,
+                  tags:["阅读","报告","调查报告","说明文","睡眠","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t2-wk3-5", n:5, title:"我的生活习惯 · 看病 · 说说调查结果", url:"units/protected/index.html?id=t2-wk3-5", ready:true,
+                  tags:["口语","生活习惯","看病","对话","调查结果"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t2-wk3-6", n:6, title:"大纲生字 · SL 25 字 + SLA 7 字*", url:"units/protected/index.html?id=t2-wk3-6", ready:true,
+                  tags:["大纲字","字卡","SLA","身体","生病","睡眠","习惯","调查报告"] },
+                { id:"t2-wk3-7", n:7, title:"常用词汇 · 健康", url:"units/protected/index.html?id=t2-wk3-7", ready:true,
+                  tags:["词卡","健康","饮食","运动","睡眠","生病","看病","心情","调查报告","选词填空"] },
+                { id:"t2-wk3-8", n:8, title:"常用句型表达 · 健康", url:"units/protected/index.html?id=t2-wk3-8", ready:true,
+                  tags:["句型","应该","最好","调查显示","由此可见","在…方面","既…又…","改错","俗语","病从口入"] }
+              ]}
             ]}
           ]
         },
