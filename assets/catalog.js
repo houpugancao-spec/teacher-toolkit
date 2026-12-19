@@ -329,6 +329,33 @@ window.CATALOG = {
                 { id:"t2-wk4-5", n:5, title:"基础知识测验 · 健康", url:"units/protected/index.html?id=t2-wk4-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-19：WK5「节日① 春节」= 学 + 准备（说明文、报纸文章·校报）；🔒 Supabase t2-wk5-1…8
+            { id:"t2-wk5", no:"WK5", title:"春节", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t2-wk5-1", n:1, title:"Text 1 · 李老师介绍春节", url:"units/protected/index.html?id=t2-wk5-1", ready:true,
+                  tags:["听力","演讲稿","春节","过年","除夕","年夜饭","拜年","红包","词卡","跟读"] },
+                { id:"t2-wk5-2", n:2, title:"Text 2 · 王明和林小雨视频拜年", url:"units/protected/index.html?id=t2-wk5-2", ready:true,
+                  tags:["听力","对话","视频拜年","压岁钱","季节","祝福","词卡","跟读"] },
+                { id:"t2-wk5-3", n:3, title:"Text 3 · 去博士山看春节活动", url:"units/protected/index.html?id=t2-wk5-3", ready:true,
+                  tags:["听力","对话","博士山","舞龙舞狮","庆祝活动","免费","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t2-wk5-4", n:4, title:"中国人怎么过春节", url:"units/protected/index.html?id=t2-wk5-4", ready:true,
+                  tags:["阅读","报纸文章","校报","说明文","春节","习俗","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t2-wk5-5", n:5, title:"介绍春节 · 视频拜年 · 澳洲华人怎么过春节", url:"units/protected/index.html?id=t2-wk5-5", ready:true,
+                  tags:["口语","介绍春节","视频拜年","对话","说明文"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t2-wk5-6", n:6, title:"大纲生字 · SL 21 字 + SLA 7 字*", url:"units/protected/index.html?id=t2-wk5-6", ready:true,
+                  tags:["大纲字","字卡","SLA","春节","季节","习俗","祝福","华人"] },
+                { id:"t2-wk5-7", n:7, title:"常用词汇 · 春节", url:"units/protected/index.html?id=t2-wk5-7", ready:true,
+                  tags:["词卡","春节","节日","年夜饭","新年活动","祝福语","在澳洲过春节","季节","说明文","选词填空"] },
+                { id:"t2-wk5-8", n:8, title:"常用句型表达 · 春节", url:"units/protected/index.html?id=t2-wk5-8", ready:true,
+                  tags:["句型","也叫","把…贴在…","听起来像","期间","象征","不只是…也是…","改错","俗语","年年有余"] }
+              ]}
             ]}
           ]
         },
