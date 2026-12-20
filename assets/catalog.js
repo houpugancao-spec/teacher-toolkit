@@ -356,6 +356,27 @@ window.CATALOG = {
                 { id:"t2-wk5-8", n:8, title:"常用句型表达 · 春节", url:"units/protected/index.html?id=t2-wk5-8", ready:true,
                   tags:["句型","也叫","把…贴在…","听起来像","期间","象征","不只是…也是…","改错","俗语","年年有余"] }
               ]}
+            ]},
+            // 12-20：WK6「春节 · 完成与测验」；🔒 Supabase t2-wk6-1…5
+            { id:"t2-wk6", no:"WK6", title:"春节 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t2-wk6-1", n:1, title:"Text 4 · 马克第一次在中国过春节", url:"units/protected/index.html?id=t2-wk6-1", ready:true,
+                  tags:["听力","原文填空","跟读","春节","讲究","演讲稿","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t2-wk6-2", n:2, title:"听写 · 春节", url:"units/protected/index.html?id=t2-wk6-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t2-wk6-3", n:3, title:"看材料写作 · 过春节的讲究", url:"units/protected/index.html?id=t2-wk6-3", ready:true,
+                  tags:["看材料写作","说明文","报纸文章","校报","审题","记叙变说明","提纲","讲究"] },
+                { id:"t2-wk6-4", n:4, title:"范文词句 · 过春节要注意什么", url:"units/protected/index.html?id=t2-wk6-4", ready:true,
+                  tags:["范文","说明文","总分总","说明方法","客观","词卡","入乡随俗","要不然","千万"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t2-wk6-5", n:5, title:"基础知识测验 · 春节", url:"units/protected/index.html?id=t2-wk6-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
           ]
         },
