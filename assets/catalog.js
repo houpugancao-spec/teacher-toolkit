@@ -404,6 +404,27 @@ window.CATALOG = {
                 { id:"t2-wk7-8", n:8, title:"常用句型表达 · 中秋节", url:"units/protected/index.html?id=t2-wk7-8", ready:true,
                   tags:["句型","欢迎…参加…","请…在…以前…","定于","之所以…是因为…","以及","改错","俗语","静夜思","每逢佳节倍思亲"] }
               ]}
+            ]},
+            // 12-20：WK8「中秋节 · 完成与测验」；🔒 Supabase t2-wk8-1…5
+            { id:"t2-wk8", no:"WK8", title:"中秋节 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t2-wk8-1", n:1, title:"Text 4 · 安娜去博士山看中秋灯会", url:"units/protected/index.html?id=t2-wk8-1", ready:true,
+                  tags:["听力","原文填空","跟读","中秋节","灯会","博士山","演讲稿","记叙文","千里共婵娟"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t2-wk8-2", n:2, title:"听写 · 中秋节", url:"units/protected/index.html?id=t2-wk8-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t2-wk8-3", n:3, title:"看材料写作 · 博士山中秋灯会的通知", url:"units/protected/index.html?id=t2-wk8-3", ready:true,
+                  tags:["看材料写作","通知","说明文","审题","记叙变说明","提纲","注意事项"] },
+                { id:"t2-wk8-4", n:4, title:"范文词句 · 博士山中秋灯会的通知", url:"units/protected/index.html?id=t2-wk8-4", ready:true,
+                  tags:["范文","通知","说明文","说明方法","客观","词卡","定于","集合","只要"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t2-wk8-5", n:5, title:"基础知识测验 · 中秋节", url:"units/protected/index.html?id=t2-wk8-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
           ]
         },
