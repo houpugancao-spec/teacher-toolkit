@@ -447,7 +447,35 @@ window.CATALOG = {
             ]}
           ]
         },
-        { id:"y10-t3", no:"T3", title:"第三学期", weeks:[] },
+        { id:"y10-t3", no:"T3", title:"第三学期", weeks:[
+            // 12-21：T3 = 说服文学期（作文 = 给材料，约 150 字）；WK1「爱好运动① 运动与比赛」= 学 + 准备（演讲稿·说服文）；🔒 Supabase t3-wk1-1…8
+            { id:"t3-wk1", no:"WK1", title:"运动与比赛", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t3-wk1-1", n:1, title:"Text 1 · 张老师介绍学校运动队", url:"units/protected/index.html?id=t3-wk1-1", ready:true,
+                  tags:["听力","演讲稿","运动队","训练","比赛","报名","马拉松","词卡","跟读"] },
+                { id:"t3-wk1-2", n:2, title:"Text 2 · 安娜劝王明参加乒乓球队", url:"units/protected/index.html?id=t3-wk1-2", ready:true,
+                  tags:["听力","对话","劝说","乒乓球队","招新","再说","正因为…才…","词卡","跟读"] },
+                { id:"t3-wk1-3", n:3, title:"Text 3 · 安娜的语音留言：训练改时间了", url:"units/protected/index.html?id=t3-wk1-3", ready:true,
+                  tags:["听力","留言","改时间","青少年比赛","约好","短信","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t3-wk1-4", n:4, title:"我在乒乓球队的一年", url:"units/protected/index.html?id=t3-wk1-4", ready:true,
+                  tags:["阅读","校报","记叙文","乒乓球","演讲稿","说服文","给材料作文","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t3-wk1-5", n:5, title:"我喜欢的运动 · 劝朋友参加球队 · 一分钟劝说", url:"units/protected/index.html?id=t3-wk1-5", ready:true,
+                  tags:["口语","我喜欢的运动","劝说","对话","说服"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t3-wk1-6", n:6, title:"大纲生字 · SL 8 字 + SLA 8 字*", url:"units/protected/index.html?id=t3-wk1-6", ready:true,
+                  tags:["大纲字","字卡","SLA","运动","比赛","劝说","多音字"] },
+                { id:"t3-wk1-7", n:7, title:"常用词汇 · 运动与比赛", url:"units/protected/index.html?id=t3-wk1-7", ready:true,
+                  tags:["词卡","运动","球队","训练","比赛","运动的好处","劝别人","说服","选词填空"] },
+                { id:"t3-wk1-8", n:8, title:"常用句型表达 · 运动与比赛", url:"units/protected/index.html?id=t3-wk1-8", ready:true,
+                  tags:["句型","建议…赶紧…","多着呢","不是吗","难道…吗","再说","正因为…才…","俗语","心动不如行动"] }
+              ]}
+            ]}
+        ] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
         {
           id:"kongzi", no:"第九课", title:"孔子", topic:"人物·文化",
