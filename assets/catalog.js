@@ -425,6 +425,25 @@ window.CATALOG = {
                 { id:"t2-wk8-5", n:5, title:"基础知识测验 · 中秋节", url:"units/protected/index.html?id=t2-wk8-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-20：WK9 = 复习 + T2 小测 + 基础字（照 T1 WK9）；🔒 Supabase t2-wk9-1…5，tier prep
+            { id:"t2-wk9", no:"WK9", title:"复习 + T2 小测", groups:[
+              { name:"复习", ico:"📚", sections:[
+                { id:"t2-wk9-1", n:1, title:"格式复习 · 期刊 / 报告 / 报纸 / 通知 / 邮件", url:"units/protected/index.html?id=t2-wk9-1", ready:true,
+                  tags:["复习","格式","期刊文章","报告","报纸文章","通知","电子邮件","演讲稿","说明文"] },
+                { id:"t2-wk9-2", n:2, title:"T2 词汇句型大复习", url:"units/protected/index.html?id=t2-wk9-2", ready:true,
+                  tags:["复习","词卡","选词填空","句型"] }
+              ]},
+              { name:"小测", ico:"📝", sections:[
+                { id:"t2-wk9-3", n:3, title:"T2 小测（50 分）", url:"units/protected/index.html?id=t2-wk9-3", ready:true,
+                  tags:["测验","听力","阅读","校报","拼音","词义","句型","语序","俗语"] }
+              ]},
+              { name:"基础字", ico:"🔤", sections:[
+                { id:"t2-wk9-4", n:4, title:"基础字（三）· 人 · 颜色 · 小词", url:"units/protected/index.html?id=t2-wk9-4", ready:true,
+                  tags:["大纲生字","基础字","字卡"] },
+                { id:"t2-wk9-5", n:5, title:"基础字（四）· 时间 · 动作 · 量词", url:"units/protected/index.html?id=t2-wk9-5", ready:true,
+                  tags:["大纲生字","基础字","字卡"] }
+              ]}
             ]}
           ]
         },
