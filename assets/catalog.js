@@ -377,6 +377,33 @@ window.CATALOG = {
                 { id:"t2-wk6-5", n:5, title:"基础知识测验 · 春节", url:"units/protected/index.html?id=t2-wk6-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-20：WK7「中秋节 · 在澳洲过中国节」；🔒 Supabase t2-wk7-1…8
+            { id:"t2-wk7", no:"WK7", title:"中秋节", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t2-wk7-1", n:1, title:"Text 1 · 李老师介绍中秋节", url:"units/protected/index.html?id=t2-wk7-1", ready:true,
+                  tags:["听力","演讲稿","中秋节","团圆","月饼","赏月","嫦娥","静夜思","词卡","跟读"] },
+                { id:"t2-wk7-2", n:2, title:"Text 2 · 安娜和马克商量参加中秋晚会", url:"units/protected/index.html?id=t2-wk7-2", ready:true,
+                  tags:["听力","对话","中秋晚会","报名","表演节目","外套","词卡","跟读"] },
+                { id:"t2-wk7-3", n:3, title:"Text 3 · 林小雨的语音留言", url:"units/protected/index.html?id=t2-wk7-3", ready:true,
+                  tags:["听力","语音留言","北京","中秋节","视频","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t2-wk7-4", n:4, title:"中秋晚会的通知", url:"units/protected/index.html?id=t2-wk7-4", ready:true,
+                  tags:["阅读","通知","说明文","中秋晚会","学生会","生词","阅读理解","审题","邮件"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t2-wk7-5", n:5, title:"介绍中秋节 · 商量参加中秋晚会 · 给笔友留言", url:"units/protected/index.html?id=t2-wk7-5", ready:true,
+                  tags:["口语","介绍中秋节","对话","留言","说明文"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t2-wk7-6", n:6, title:"大纲生字 · SL 21 字 + SLA 5 字*", url:"units/protected/index.html?id=t2-wk7-6", ready:true,
+                  tags:["大纲字","字卡","SLA","中秋节","月亮","古诗","通知","邮件"] },
+                { id:"t2-wk7-7", n:7, title:"常用词汇 · 中秋节", url:"units/protected/index.html?id=t2-wk7-7", ready:true,
+                  tags:["词卡","中秋节","中秋习俗","嫦娥","古诗","天气","中秋晚会","通知","邮件","在澳洲过中国节","说明文","选词填空"] },
+                { id:"t2-wk7-8", n:8, title:"常用句型表达 · 中秋节", url:"units/protected/index.html?id=t2-wk7-8", ready:true,
+                  tags:["句型","欢迎…参加…","请…在…以前…","定于","之所以…是因为…","以及","改错","俗语","静夜思","每逢佳节倍思亲"] }
+              ]}
             ]}
           ]
         },
