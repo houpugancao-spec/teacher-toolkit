@@ -570,6 +570,27 @@ window.CATALOG = {
                 { id:"t3-wk5-8", n:8, title:"常用句型表达 · 旅游景点", url:"units/protected/index.html?id=t3-wk5-8", ready:true,
                   tags:["句型","离…有…公里","最有名的是","与其…不如…","以…闻名","俗语","不到长城非好汉"] }
               ]}
+            ]},
+            // 12-21：WK6「旅游② 完成与测验」（材料 = 林小雨的发言 → 写邮件·说服文）；🔒 Supabase t3-wk6-1…5
+            { id:"t3-wk6", no:"WK6", title:"旅游景点 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t3-wk6-1", n:1, title:"Text 4 · 林小雨的墨尔本之旅", url:"units/protected/index.html?id=t3-wk6-1", ready:true,
+                  tags:["听力","原文填空","跟读","大洋路","冲浪","企鹅","演讲稿","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t3-wk6-2", n:2, title:"听写 · 旅游景点", url:"units/protected/index.html?id=t3-wk6-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t3-wk6-3", n:3, title:"看材料写作 · 劝王明放假的时候来墨尔本玩", url:"units/protected/index.html?id=t3-wk6-3", ready:true,
+                  tags:["看材料写作","说服文","邮件","审题","从材料里找好处","提纲","旅游"] },
+                { id:"t3-wk6-4", n:4, title:"范文词句 · 安娜给王明的邮件", url:"units/protected/index.html?id=t3-wk6-4", ready:true,
+                  tags:["范文","说服文","邮件","首先其次另外","反问","与其…不如…","词卡","鼓动性"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t3-wk6-5", n:5, title:"基础知识测验 · 旅游景点", url:"units/protected/index.html?id=t3-wk6-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
         ] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
