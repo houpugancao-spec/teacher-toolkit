@@ -543,6 +543,33 @@ window.CATALOG = {
                 { id:"t3-wk4-5", n:5, title:"基础知识测验 · 爱好与娱乐", url:"units/protected/index.html?id=t3-wk4-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-21：WK5「旅游① 旅游景点」= 学 + 准备（材料 = 大洋路旅游广告 → 写邮件·说服文）；🔒 Supabase t3-wk5-1…8
+            { id:"t3-wk5", no:"WK5", title:"旅游景点", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t3-wk5-1", n:1, title:"Text 1 · 张导游介绍菲利普岛", url:"units/protected/index.html?id=t3-wk5-1", ready:true,
+                  tags:["听力","导游","菲利普岛","企鹅","海边","风景","词卡","跟读"] },
+                { id:"t3-wk5-2", n:2, title:"Text 2 · 马克和安娜商量放假的时候去哪儿玩", url:"units/protected/index.html?id=t3-wk5-2", ready:true,
+                  tags:["听力","对话","大洋路","冲浪","暖和","与其…不如…","词卡","跟读"] },
+                { id:"t3-wk5-3", n:3, title:"Text 3 · 林小雨的语音留言：北京的景点", url:"units/protected/index.html?id=t3-wk5-3", ready:true,
+                  tags:["听力","留言","长城","故宫","颐和园","不到长城非好汉","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t3-wk5-4", n:4, title:"大洋路 · 来了就不想走！", url:"units/protected/index.html?id=t3-wk5-4", ready:true,
+                  tags:["阅读","广告","大洋路","十二门徒石","邮件","说服文","给材料作文","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t3-wk5-5", n:5, title:"介绍去过的地方 · 商量去哪儿玩 · 一分钟推荐景点", url:"units/protected/index.html?id=t3-wk5-5", ready:true,
+                  tags:["口语","介绍地方","对话","推荐","说服"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t3-wk5-6", n:6, title:"大纲生字 · SL 12 字 + SLA 5 字*", url:"units/protected/index.html?id=t3-wk5-6", ready:true,
+                  tags:["大纲字","字卡","SLA","山水","天气","季节","计划","多音字"] },
+                { id:"t3-wk5-7", n:7, title:"常用词汇 · 旅游景点", url:"units/protected/index.html?id=t3-wk5-7", ready:true,
+                  tags:["词卡","旅游","景点","天气和季节","交通和住宿","旅游活动","感受和评价","选词填空"] },
+                { id:"t3-wk5-8", n:8, title:"常用句型表达 · 旅游景点", url:"units/protected/index.html?id=t3-wk5-8", ready:true,
+                  tags:["句型","离…有…公里","最有名的是","与其…不如…","以…闻名","俗语","不到长城非好汉"] }
+              ]}
             ]}
         ] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
