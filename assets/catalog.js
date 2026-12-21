@@ -522,6 +522,27 @@ window.CATALOG = {
                 { id:"t3-wk3-8", n:8, title:"常用句型表达 · 爱好与娱乐", url:"units/protected/index.html?id=t3-wk3-8", ready:true,
                   tags:["句型","我对…很好奇","一点儿也不","你担心…？其实…","何乐而不为","连…都…","俗语","兴趣是最好的老师"] }
               ]}
+            ]},
+            // 12-21：WK4「爱好娱乐② 完成与测验」（材料 = 马克的发言 → 写私人信件·说服文）；🔒 Supabase t3-wk4-1…5
+            { id:"t3-wk4", no:"WK4", title:"爱好与娱乐 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t3-wk4-1", n:1, title:"Text 4 · 马克参加中国文化社", url:"units/protected/index.html?id=t3-wk4-1", ready:true,
+                  tags:["听力","原文填空","跟读","文化社","书法","毛笔字","演讲稿","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t3-wk4-2", n:2, title:"听写 · 爱好与娱乐", url:"units/protected/index.html?id=t3-wk4-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t3-wk4-3", n:3, title:"看材料写作 · 劝王明参加中国文化社", url:"units/protected/index.html?id=t3-wk4-3", ready:true,
+                  tags:["看材料写作","说服文","私人信件","审题","从材料里找好处","提纲","文化社"] },
+                { id:"t3-wk4-4", n:4, title:"范文词句 · 安娜给王明的信", url:"units/protected/index.html?id=t3-wk4-4", ready:true,
+                  tags:["范文","说服文","私人信件","首先其次另外","反问","鼓动性","词卡","何乐而不为"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t3-wk4-5", n:5, title:"基础知识测验 · 爱好与娱乐", url:"units/protected/index.html?id=t3-wk4-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
         ] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
