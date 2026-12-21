@@ -495,6 +495,33 @@ window.CATALOG = {
                 { id:"t3-wk2-5", n:5, title:"基础知识测验 · 运动与比赛", url:"units/protected/index.html?id=t3-wk2-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-21：WK3「爱好娱乐① 爱好与娱乐」= 学 + 准备（材料 = 文化社招新广告 → 写私人信件·说服文）；🔒 Supabase t3-wk3-1…8
+            { id:"t3-wk3", no:"WK3", title:"爱好与娱乐", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t3-wk3-1", n:1, title:"Text 1 · 玛丽老师介绍中国文化社", url:"units/protected/index.html?id=t3-wk3-1", ready:true,
+                  tags:["听力","演讲稿","文化社","招新","书法","弹古筝","展览","词卡","跟读"] },
+                { id:"t3-wk3-2", n:2, title:"Text 2 · 马克和林小雨聊爱好", url:"units/protected/index.html?id=t3-wk3-2", ready:true,
+                  tags:["听力","对话","爱好","电影迷","京剧","好奇","一言为定","词卡","跟读"] },
+                { id:"t3-wk3-3", n:3, title:"Text 3 · 王明的语音留言：周末去看中国电影", url:"units/protected/index.html?id=t3-wk3-3", ready:true,
+                  tags:["听力","留言","邀请","电影节","喜剧","学生票","取票","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t3-wk3-4", n:4, title:"中国文化社招新会员啦！", url:"units/protected/index.html?id=t3-wk3-4", ready:true,
+                  tags:["阅读","广告","文化社","私人信件","说服文","给材料作文","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t3-wk3-5", n:5, title:"我的爱好 · 邀请同学参加活动 · 一分钟邀请", url:"units/protected/index.html?id=t3-wk3-5", ready:true,
+                  tags:["口语","我的爱好","邀请","对话","说服"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t3-wk3-6", n:6, title:"大纲生字 · SL 7 字 + SLA 10 字*", url:"units/protected/index.html?id=t3-wk3-6", ready:true,
+                  tags:["大纲字","字卡","SLA","爱好","娱乐","社团","邀请","多音字"] },
+                { id:"t3-wk3-7", n:7, title:"常用词汇 · 爱好与娱乐", url:"units/protected/index.html?id=t3-wk3-7", ready:true,
+                  tags:["词卡","爱好","电影","社团","邀请","感受和评价","习惯表达","选词填空"] },
+                { id:"t3-wk3-8", n:8, title:"常用句型表达 · 爱好与娱乐", url:"units/protected/index.html?id=t3-wk3-8", ready:true,
+                  tags:["句型","我对…很好奇","一点儿也不","你担心…？其实…","何乐而不为","连…都…","俗语","兴趣是最好的老师"] }
+              ]}
             ]}
         ] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
