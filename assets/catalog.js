@@ -591,6 +591,33 @@ window.CATALOG = {
                 { id:"t3-wk6-5", n:5, title:"基础知识测验 · 旅游景点", url:"units/protected/index.html?id=t3-wk6-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-22：WK7「出行与游学」= 学 + 准备（材料 = 中国游学团七日行程 → 给校长写公务信件·说服文）；🔒 Supabase t3-wk7-1…8
+            { id:"t3-wk7", no:"WK7", title:"出行与游学", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t3-wk7-1", n:1, title:"Text 1 · 马克在火车站买票", url:"units/protected/index.html?id=t3-wk7-1", ready:true,
+                  tags:["听力","对话","买票","火车站","高铁","西安","银行卡","词卡","跟读"] },
+                { id:"t3-wk7-2", n:2, title:"Text 2 · 李老师介绍中国游学团", url:"units/protected/index.html?id=t3-wk7-2", ready:true,
+                  tags:["听力","演讲稿","游学","北京","西安","上海","词卡","跟读"] },
+                { id:"t3-wk7-3", n:3, title:"Text 3 · 安娜在上海问路", url:"units/protected/index.html?id=t3-wk7-3", ready:true,
+                  tags:["听力","对话","问路","地铁","往左转","上海","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t3-wk7-4", n:4, title:"中国游学团七日行程", url:"units/protected/index.html?id=t3-wk7-4", ready:true,
+                  tags:["阅读","行程表","计划","游学","公务信件","说服文","给材料作文","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t3-wk7-5", n:5, title:"买票 · 问路 · 酒店前台 · 一分钟建议", url:"units/protected/index.html?id=t3-wk7-5", ready:true,
+                  tags:["口语","角色扮演","买票","问路","酒店","建议","说服"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t3-wk7-6", n:6, title:"大纲生字 · SL 9 字 + SLA 11 字*", url:"units/protected/index.html?id=t3-wk7-6", ready:true,
+                  tags:["大纲字","字卡","SLA","交通","买票","付钱","旅途","多音字"] },
+                { id:"t3-wk7-7", n:7, title:"常用词汇 · 出行与游学", url:"units/protected/index.html?id=t3-wk7-7", ready:true,
+                  tags:["词卡","交通工具","买票订票","付钱","车站和机场","住酒店","问路","游学","选词填空"] },
+                { id:"t3-wk7-8", n:8, title:"常用句型表达 · 出行与游学", url:"units/protected/index.html?id=t3-wk7-8", ready:true,
+                  tags:["句型","买票","问路","公务信件","尊敬的","此致敬礼","俗语","读万卷书行万里路"] }
+              ]}
             ]}
         ] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
