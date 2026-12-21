@@ -474,6 +474,27 @@ window.CATALOG = {
                 { id:"t3-wk1-8", n:8, title:"常用句型表达 · 运动与比赛", url:"units/protected/index.html?id=t3-wk1-8", ready:true,
                   tags:["句型","建议…赶紧…","多着呢","不是吗","难道…吗","再说","正因为…才…","俗语","心动不如行动"] }
               ]}
+            ]},
+            // 12-21：WK2「运动与比赛 · 完成与测验」（材料 = Text 4 记叙文 → 写演讲稿·说服文）；🔒 Supabase t3-wk2-1…5
+            { id:"t3-wk2", no:"WK2", title:"运动与比赛 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t3-wk2-1", n:1, title:"Text 4 · 安娜第一次跑马拉松", url:"units/protected/index.html?id=t3-wk2-1", ready:true,
+                  tags:["听力","原文填空","跟读","马拉松","坚持","演讲稿","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t3-wk2-2", n:2, title:"听写 · 运动与比赛", url:"units/protected/index.html?id=t3-wk2-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t3-wk2-3", n:3, title:"看材料写作 · 劝同学们参加墨尔本马拉松", url:"units/protected/index.html?id=t3-wk2-3", ready:true,
+                  tags:["看材料写作","说服文","演讲稿","审题","从材料里找理由","提纲","马拉松"] },
+                { id:"t3-wk2-4", n:4, title:"范文词句 · 一起去跑墨尔本马拉松吧", url:"units/protected/index.html?id=t3-wk2-4", ready:true,
+                  tags:["范文","说服文","观点理由号召","反问","设问","鼓动性","词卡","心动不如行动"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t3-wk2-5", n:5, title:"基础知识测验 · 运动与比赛", url:"units/protected/index.html?id=t3-wk2-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
         ] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
