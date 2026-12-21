@@ -618,6 +618,27 @@ window.CATALOG = {
                 { id:"t3-wk7-8", n:8, title:"常用句型表达 · 出行与游学", url:"units/protected/index.html?id=t3-wk7-8", ready:true,
                   tags:["句型","买票","问路","公务信件","尊敬的","此致敬礼","俗语","读万卷书行万里路"] }
               ]}
+            ]},
+            // 12-22：WK8「出行与游学 · 完成与测验」（材料 = 安娜的发言 → 给校长写公务信件·说服文，建议结成姐妹学校）；🔒 Supabase t3-wk8-1…5
+            { id:"t3-wk8", no:"WK8", title:"出行与游学 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t3-wk8-1", n:1, title:"Text 4 · 安娜的中国游学", url:"units/protected/index.html?id=t3-wk8-1", ready:true,
+                  tags:["听力","原文填空","跟读","游学","上海","姐妹学校","演讲稿","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t3-wk8-2", n:2, title:"听写 · 出行与游学", url:"units/protected/index.html?id=t3-wk8-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t3-wk8-3", n:3, title:"看材料写作 · 建议学校结成姐妹学校", url:"units/protected/index.html?id=t3-wk8-3", ready:true,
+                  tags:["看材料写作","说服文","公务信件","审题","从材料里找理由","提纲","游学"] },
+                { id:"t3-wk8-4", n:4, title:"范文词句 · 马克给校长的信", url:"units/protected/index.html?id=t3-wk8-4", ready:true,
+                  tags:["范文","说服文","公务信件","首先其次另外","反问","有朋自远方来","孔子","词卡","鼓动性"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t3-wk8-5", n:5, title:"基础知识测验 · 出行与游学", url:"units/protected/index.html?id=t3-wk8-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
         ] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
