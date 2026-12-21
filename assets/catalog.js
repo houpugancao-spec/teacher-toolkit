@@ -639,6 +639,25 @@ window.CATALOG = {
                 { id:"t3-wk8-5", n:5, title:"基础知识测验 · 出行与游学", url:"units/protected/index.html?id=t3-wk8-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-22：WK9「复习 + T3 小测 + 基础字」（格式复习六种 + 说服文；小测 Text 5 + 倡议书；基础字（五）（六）全是 SLA）；🔒 Supabase t3-wk9-1…5
+            { id:"t3-wk9", no:"WK9", title:"复习 + T3 小测", groups:[
+              { name:"复习", ico:"📚", sections:[
+                { id:"t3-wk9-1", n:1, title:"格式复习 · 演讲稿 / 书信 / 广告 / 邮件 / 行程表 / 公务信件", url:"units/protected/index.html?id=t3-wk9-1", ready:true,
+                  tags:["复习","格式","演讲稿","书信","广告","电子邮件","行程表","公务信件","说服文"] },
+                { id:"t3-wk9-2", n:2, title:"T3 词汇句型大复习", url:"units/protected/index.html?id=t3-wk9-2", ready:true,
+                  tags:["复习","词卡","选词填空","句型"] }
+              ]},
+              { name:"小测", ico:"📝", sections:[
+                { id:"t3-wk9-3", n:3, title:"T3 小测（50 分）", url:"units/protected/index.html?id=t3-wk9-3", ready:true,
+                  tags:["测验","听力","阅读","倡议书","拼音","词义","句型","语序","俗语"] }
+              ]},
+              { name:"基础字", ico:"🔤", sections:[
+                { id:"t3-wk9-4", n:4, title:"基础字（五）· 人和生活", url:"units/protected/index.html?id=t3-wk9-4", ready:true,
+                  tags:["大纲生字","基础字","字卡","SLA"] },
+                { id:"t3-wk9-5", n:5, title:"基础字（六）· 小词和动作", url:"units/protected/index.html?id=t3-wk9-5", ready:true,
+                  tags:["大纲生字","基础字","字卡","SLA","多音字"] }
+              ]}
             ]}
         ] },
         { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
