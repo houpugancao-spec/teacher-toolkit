@@ -33,7 +33,7 @@
     const pools=[{cat:"lecture",skill:null,list:g.lecture||[]}];
     const pr=g.practice||{}; Object.keys(pr).forEach(sk=>pools.push({cat:"practice",skill:sk,list:pr[sk]||[]}));
     // 年级可自定义一级目录（Y11 的 听力/口语/作文/复习材料）；没定义就还是原来那三类
-    (g.categories||[{id:"homework"},{id:"exam"},{id:"other"}]).forEach(c=>{
+    (g.categories||CAT.categories||[]).forEach(c=>{
       if(c.id!=="lecture"&&c.id!=="practice") pools.push({cat:c.id,skill:null,list:g[c.id]||[]}); });
     pools.forEach(p=>(p.list||[]).forEach(co=>{
       if((co.sections||[]).some(s=>s.id===L.id)){
@@ -235,13 +235,14 @@
     if(catId) h+="&cat="+encodeURIComponent(catId);
     if(skillName) h+="&skill="+encodeURIComponent(skillName);
     if(term) return h+"&course="+encodeURIComponent(term.id)+"&unit="+encodeURIComponent(week.id);
+    if(catId==="practice" && course && course.overview) h+="&unit="+encodeURIComponent(course.id);   // 孔子/诸葛亮在 练习 › 阅读
     if(catId==="lecture" && course && course.id) h+="&course="+encodeURIComponent(course.id);
     return h;
   })();
   // 学期周页：小导航是 主页 › 年级 › T1 › WK1（多给学期一级，免得学生要回主页重新点）
   const termLink = term ? `<a href="../../index.html#g=${gradeIdx}&cat=lecture&course=${encodeURIComponent(term.id)}">${esc(term.no)}</a>` : "";
   const upLabel = term ? `${week.no} ${week.title}`
-    : (catId==="lecture" && course)
+    : (course && (catId==="lecture" || (catId==="practice" && course.overview)))
       ? [course.no,course.title].filter(Boolean).join(" ")
       : (skillName || catLabel);
   // 「☰ 目录」：只有在 catalog 里查得到同单元兄弟节（secs>1）且不是总览页时才出现。

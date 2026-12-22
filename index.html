@@ -30,8 +30,8 @@
   const C=window.CATALOG;
   const CN=["一","二","三","四","五","六","七","八","九","十","十一","十二",
             "十三","十四","十五","十六","十七","十八","十九","二十"];
-  const CAT_ICO={lecture:"📖",practice:"✍️",homework:"📝",exam:"📊",other:"📦"};
-  // 年级可以自带一级目录（如 Y11 的 听力/口语/作文/复习材料）；没写就用全站那五类。
+  const CAT_ICO={lecture:"📖",practice:"✍️",other:"📦"};
+  // 年级可以自带一级目录（如 Y11 的 听力/口语/作文/复习材料）；没写就用全站那几类。
   const catsOf=g=>(g&&g.categories)||C.categories;
   const catName=(id,g)=>{const c=catsOf(g).find(x=>x.id===id);return c?c.name:id;};
   document.getElementById('brand').textContent=C.site;
@@ -49,6 +49,11 @@
     const q={}; h.split("&").forEach(kv=>{const i=kv.indexOf("="); if(i>0) q[kv.slice(0,i)]=decodeURIComponent(kv.slice(i+1));});
     const gi=parseInt(q.g,10);
     state={ g:(gi>=0&&gi<C.grades.length)?gi:0, cat:q.cat||null, course:q.course||null, skill:q.skill||null, unit:q.unit||null };
+    // 孔子/诸葛亮 2026-12-22 从「授课」移到「练习 › 阅读」：旧链接 cat=lecture&course=kongzi 照样能到
+    if(state.cat==="lecture"&&state.course&&!(C.grades[state.g].lecture||[]).some(x=>x.id===state.course)){
+      const pr=C.grades[state.g].practice||{}, sk=Object.keys(pr).find(k=>pr[k].some(x=>x.id===state.course));
+      if(sk) state={g:state.g,cat:"practice",course:null,skill:sk,unit:state.course};
+    }
     return true;
   }
   function writeHash(push){
@@ -76,7 +81,11 @@
     (g.lecture||[]).forEach(co=>(co.weeks||[]).forEach(wk=>(wk.groups||[]).forEach(gr=>(gr.sections||[]).forEach(s=>FLAT.push({
       url:s.url,title:`${wk.no} ${gr.name} · ${s.title}`,ready:s.ready,tags:s.tags||[],path:`${g.name} · 授课 · ${co.no} · ${wk.no} ${wk.title}`})))));
     const pr=g.practice||{};
-    Object.keys(pr).forEach(sk=>(pr[sk]||[]).forEach(it=>FLAT.push({url:it.url,title:it.title,ready:it.ready,tags:it.tags||[],path:`${g.name} · 练习 · ${sk}`})));
+    Object.keys(pr).forEach(sk=>(pr[sk]||[]).forEach(it=>{
+      // 整门课（带 overview）：每节单独进索引
+      if(it.overview) (it.sections||[]).forEach(s=>FLAT.push({url:s.url,title:`第${CN[s.n-1]}节 ${s.title}`,ready:s.ready,tags:s.tags||[],path:`${g.name} · 练习 · ${sk} · ${it.no} ${it.title}`}));
+      else FLAT.push({url:it.url,title:it.title,ready:it.ready,tags:it.tags||[],path:`${g.name} · 练习 · ${sk}`});
+    }));
     // 除授课/练习外的类别（含年级自定义的），都是「项目数组」，一律按同一种方式进搜索索引
     catsOf(g).forEach(c=>{ if(c.id==="lecture"||c.id==="practice") return;
       (g[c.id]||[]).forEach(it=>{
@@ -99,7 +108,7 @@
   function catCard(g,c){
     let cnt=0;
     if(c.id==="lecture"){const lc=g.lecture||[],nt=lc.filter(x=>x.weeks).length;
-      cnt=(nt?nt+" 个学期 · ":"")+(lc.length-nt)+" 门课";}
+      cnt=[nt?nt+" 个学期":"",lc.length-nt?(lc.length-nt)+" 门课":""].filter(Boolean).join(" · ")||"0 门课";}
     else if(c.id==="practice"){let n=0;Object.values(g.practice||{}).forEach(a=>n+=a.length);cnt=n+" 个练习";}
     else cnt=(g[c.id]||[]).length+" 项";
     return `<div class="lcard nav cat" data-cat="${c.id}"><span class="ico">${c.ico||CAT_ICO[c.id]||"📁"}</span><div><div class="tt">${c.name}</div><div class="cnt">${cnt}</div></div></div>`;
@@ -144,6 +153,12 @@
     const it={url:s.url,title:`第${u&&u.arabic?s.n:CN[s.n-1]}节 · ${s.title}`,ready:s.ready,tags:s.tags};
     return linkCard(it);
   }
+  // 练习里的整门课（孔子/诸葛亮）：卡片 + 点开后的「课文总览 + 各节」
+  function practiceCourseCard(co){return `<div class="lcard nav" data-unit="${co.id}"><div class="no">${co.no}</div><div class="tt">${co.title}</div><div class="cnt">${co.topic||""} · ${(co.sections||[]).length} 节</div></div>`;}
+  function courseList(co){
+    const ov=co.overview?`<a class="lcard" href="${co.overview}"><div class="no">📖 课文总览</div><div class="tt">全文朗读 + 分节</div><div class="cnt">先从这里开始</div></a>`:"";
+    return grid(ov+(co.sections||[]).map(s=>sectionCard(s)).join(""));
+  }
   const grid=h=>`<div class="cards">${h}</div>`;
   const empty=t=>`<div class="empty">${t||"暂无内容 · 敬请期待"}</div>`;
 
@@ -160,9 +175,9 @@
       if(co&&wk) h+=`<span class="sep">›</span><a data-nav="course">${co.no} ${co.title}</a><span class="sep">›</span><span class="cur">${wk.no} ${wk.title}</span>`;
       else if(co) h+=`<span class="sep">›</span><span class="cur">${co.no} ${co.title}</span>`;
       crumbEl.innerHTML=h; return;}
-    if(state.skill){h+=`<span class="sep">›</span><span class="cur">${state.skill}</span>`;}
+    if(state.skill){h+=`<span class="sep">›</span>`+(state.unit?`<a data-nav="skill">${state.skill}</a>`:`<span class="cur">${state.skill}</span>`);}
     // 单元下钻（如「作文-话题-基础词句」的 15 节）多一级
-    if(state.unit){const u=findUnit(g);if(u)h+=`<span class="sep">›</span><span class="cur">${u.title}</span>`;}
+    if(state.unit){const u=findUnit(g);if(u)h+=`<span class="sep">›</span><span class="cur">${u.no?u.no+" ":""}${u.title}</span>`;}
     crumbEl.innerHTML=h;
   }
 
@@ -185,14 +200,14 @@
           ((gr.sections||[]).length?(gr.sections||[]).map(s=>linkCard({url:s.url,title:((s.url||"").indexOf("units/protected/")>=0?"🔒 ":"")+s.title,ready:s.ready,tags:s.tags||[]})).join(""):`<div class="lcard soon"><div class="no"><span class="badge">敬请期待</span></div></div>`)).join(""));
         return;
       }
-      const ov = course.overview
-        ? `<a class="lcard" href="${course.overview}"><div class="no">📖 课文总览</div><div class="tt">全文朗读 + 分节</div><div class="cnt">先从这里开始</div></a>`
-        : "";
-      listEl.innerHTML=grid(ov + (course.sections||[]).map(sectionCard).join("")); return;
+      listEl.innerHTML=courseList(course); return;
     }
     if(state.cat==="practice"){
       if(!state.skill){ listEl.innerHTML=grid(C.practiceSkills.map(sk=>skillCard(g,sk)).join("")); return; }
-      const items=g.practice[state.skill]||[]; listEl.innerHTML=items.length?grid(items.map(it=>linkCard(it)).join("")):empty(); return;
+      const items=(g.practice||{})[state.skill]||[];
+      // 整门课（带 overview，如 孔子/诸葛亮）：点卡片先列各节
+      if(state.unit){ const u=findUnit(g); if(u){ listEl.innerHTML=courseList(u); return; } state.unit=null; crumb(); }
+      listEl.innerHTML=items.length?grid(items.map(it=>it.overview?practiceCourseCard(it):linkCard(it)).join("")):empty(); return;
     }
     const items=g[state.cat]||[];
     // 带 drill 的条目（每节独立成页、没有自己首页的单元）先展开节列表再进节
@@ -208,6 +223,7 @@
   // 在当前年级的所有「项目数组」类别里按 id 找带 drill 的单元
   function findUnit(g){
     let hit=null;
+    if(state.cat==="practice") return ((g.practice||{})[state.skill]||[]).find(it=>it.id===state.unit&&it.overview)||null;
     catsOf(g).forEach(c=>{ if(c.id==="lecture"||c.id==="practice") return;
       (g[c.id]||[]).forEach(it=>{ if(it.id===state.unit) hit=it; }); });
     return hit;
@@ -218,7 +234,7 @@
     const el=e.target.closest('[data-cat],[data-course],[data-skill],[data-unit],[data-nav]'); if(!el)return;
     if(el.dataset.nav==="grade"){state.cat=state.course=state.skill=state.unit=null;}
     else if(el.dataset.nav==="cat"){state.course=state.skill=state.unit=null;}
-    else if(el.dataset.nav==="course"){state.unit=null;}
+    else if(el.dataset.nav==="course"||el.dataset.nav==="skill"){state.unit=null;}
     else if(el.dataset.cat){state.cat=el.dataset.cat;state.course=null;state.skill=null;state.unit=null;}
     else if(el.dataset.course){state.course=el.dataset.course;}
     else if(el.dataset.skill){state.skill=el.dataset.skill;}
