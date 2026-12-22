@@ -783,6 +783,27 @@ window.CATALOG = {
                 { id:"t4-wk5-8", n:8, title:"常用句型表达 · 手机与网上学习", url:"units/protected/index.html?id=t4-wk5-8", ready:true,
                   tags:["句型","评估文","不容忽视","优劣共存","显而易见","俗语","双刃剑","温故而知新"] }
               ]}
+            ]},
+            // 12-22：WK6「手机与网上学习 · 完成与测验」（材料 = Text 4 记叙文 → 博客·评估文）；🔒 Supabase t4-wk6-1…5
+            { id:"t4-wk6", no:"WK6", title:"手机与网上学习 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t4-wk6-1", n:1, title:"Text 4 · 王明谈「一个星期不用手机」", url:"units/protected/index.html?id=t4-wk6-1", ready:true,
+                  tags:["听力","原文填空","跟读","手机","一个星期不用手机","演讲稿","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t4-wk6-2", n:2, title:"听写 · 手机与网上学习", url:"units/protected/index.html?id=t4-wk6-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t4-wk6-3", n:3, title:"看材料写作 · 客观评价中学生用手机", url:"units/protected/index.html?id=t4-wk6-3", ready:true,
+                  tags:["看材料写作","评估文","博客","审题","好处和问题","提纲","手机"] },
+                { id:"t4-wk6-4", n:4, title:"范文词句 · 中学生用手机的利与弊", url:"units/protected/index.html?id=t4-wk6-4", ready:true,
+                  tags:["范文","评估文","博客","不可否认","议论纷纷","褒贬不一","事有一利，必有一弊","共同努力","客观","词卡"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t4-wk6-5", n:5, title:"基础知识测验 · 手机与网上学习", url:"units/protected/index.html?id=t4-wk6-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
         ] },
         {
