@@ -831,6 +831,27 @@ window.CATALOG = {
                 { id:"t4-wk7-8", n:8, title:"常用句型表达 · 智能生活", url:"units/protected/index.html?id=t4-wk7-8", ready:true,
                   tags:["句型","评估文","权衡利弊","褒贬不一","面面俱到","俗语","众口难调","与时俱进"] }
               ]}
+            ]},
+            // 12-22：WK8「智能生活 · 完成与测验」（材料 = Text 4 记叙文 → 公务信件给超市经理·评估文）；🔒 Supabase t4-wk8-1…5
+            { id:"t4-wk8", no:"WK8", title:"智能生活 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t4-wk8-1", n:1, title:"Text 4 · 马克谈「第一次自助结帐」", url:"units/protected/index.html?id=t4-wk8-1", ready:true,
+                  tags:["听力","原文填空","跟读","超市","自助结帐","演讲稿","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t4-wk8-2", n:2, title:"听写 · 智能生活", url:"units/protected/index.html?id=t4-wk8-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t4-wk8-3", n:3, title:"看材料写作 · 客观评价自助结帐", url:"units/protected/index.html?id=t4-wk8-3", ready:true,
+                  tags:["看材料写作","评估文","公务信件","审题","好处和问题","提纲","自助结帐"] },
+                { id:"t4-wk8-4", n:4, title:"范文词句 · 给超市经理的信", url:"units/protected/index.html?id=t4-wk8-4", ready:true,
+                  tags:["范文","评估文","公务信件","不可置疑","褒贬不一","凡事有利有弊","权衡利弊","客观","词卡"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t4-wk8-5", n:5, title:"基础知识测验 · 智能生活", url:"units/protected/index.html?id=t4-wk8-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
         ] },
         {
