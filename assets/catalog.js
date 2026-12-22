@@ -735,6 +735,27 @@ window.CATALOG = {
                 { id:"t4-wk3-8", n:8, title:"常用句型表达 · 绿色出行", url:"units/protected/index.html?id=t4-wk3-8", ready:true,
                   tags:["句型","评估文","尽管如此","弊端","显而易见","各有利弊","俗语","千里之行"] }
               ]}
+            ]},
+            // 12-22：WK4「绿色出行 · 完成与测验」（材料 = Text 4 马克的发言 → 报纸文章·评估文）；🔒 Supabase t4-wk4-1…5
+            { id:"t4-wk4", no:"WK4", title:"绿色出行 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t4-wk4-1", n:1, title:"Text 4 · 马克谈「骑车上学周」", url:"units/protected/index.html?id=t4-wk4-1", ready:true,
+                  tags:["听力","原文填空","跟读","绿色出行","骑车上学周","演讲稿","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t4-wk4-2", n:2, title:"听写 · 绿色出行", url:"units/protected/index.html?id=t4-wk4-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t4-wk4-3", n:3, title:"看材料写作 · 客观评价「骑车上学周」", url:"units/protected/index.html?id=t4-wk4-3", ready:true,
+                  tags:["看材料写作","评估文","报纸文章","审题","好处和问题","提纲","绿色出行"] },
+                { id:"t4-wk4-4", n:4, title:"范文词句 · 「骑车上学周」的利与弊", url:"units/protected/index.html?id=t4-wk4-4", ready:true,
+                  tags:["范文","评估文","报纸文章","不可否认","尽管如此","弊端","凡事都有两面","共同努力","客观","词卡"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t4-wk4-5", n:5, title:"基础知识测验 · 绿色出行", url:"units/protected/index.html?id=t4-wk4-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
         ] },
         {
