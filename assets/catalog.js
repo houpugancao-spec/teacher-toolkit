@@ -804,6 +804,33 @@ window.CATALOG = {
                 { id:"t4-wk6-5", n:5, title:"基础知识测验 · 手机与网上学习", url:"units/protected/index.html?id=t4-wk6-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-22：WK7「科技② 智能生活」= 学 + 准备（材料 = 餐馆通知 + 顾客留言 → 写公务信件给老板·评估文）；🔒 Supabase t4-wk7-1…8
+            { id:"t4-wk7", no:"WK7", title:"智能生活", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t4-wk7-1", n:1, title:"Text 1 · 安娜在餐馆扫码点餐", url:"units/protected/index.html?id=t4-wk7-1", ready:true,
+                  tags:["听力","对话","扫码点餐","菜单","结帐","词卡","跟读"] },
+                { id:"t4-wk7-2", n:2, title:"Text 2 · 李老师谈智能家居", url:"units/protected/index.html?id=t4-wk7-2", ready:true,
+                  tags:["听力","演讲稿","智能家居","门锁","扫地机器人","词卡","跟读"] },
+                { id:"t4-wk7-3", n:3, title:"Text 3 · 安娜的语音留言：网上订了电影票", url:"units/protected/index.html?id=t4-wk7-3", ready:true,
+                  tags:["听力","语音留言","订票","电影票","电子票","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t4-wk7-4", n:4, title:"餐馆的通知和顾客留言", url:"units/protected/index.html?id=t4-wk7-4", ready:true,
+                  tags:["阅读","通知","顾客留言","评估文","公务信件","写作","审题","提纲","好处和问题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t4-wk7-5", n:5, title:"我家的智能产品 · 教奶奶扫码点餐 · 一分钟客观评价", url:"units/protected/index.html?id=t4-wk7-5", ready:true,
+                  tags:["口语","智能产品","扫码点餐","角色扮演","客观评价"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t4-wk7-6", n:6, title:"大纲生字 · SLA 6 字*", url:"units/protected/index.html?id=t4-wk7-6", ready:true,
+                  tags:["大纲字","字卡","SLA","智能产品","结帐"] },
+                { id:"t4-wk7-7", n:7, title:"常用词汇 · 智能生活", url:"units/protected/index.html?id=t4-wk7-7", ready:true,
+                  tags:["词卡","扫码点餐","餐馆","付钱","智能家居","网上订票","安全","评价","选词填空"] },
+                { id:"t4-wk7-8", n:8, title:"常用句型表达 · 智能生活", url:"units/protected/index.html?id=t4-wk7-8", ready:true,
+                  tags:["句型","评估文","权衡利弊","褒贬不一","面面俱到","俗语","众口难调","与时俱进"] }
+              ]}
             ]}
         ] },
         {
