@@ -852,6 +852,23 @@ window.CATALOG = {
                 { id:"t4-wk8-5", n:5, title:"基础知识测验 · 智能生活", url:"units/protected/index.html?id=t4-wk8-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-22：WK9「复习 + T4 小测 + 基础字」（格式复习五种 + 评估文；小测 Text 5 + 校报文章；基础字（七）哲央 → 大纲字全齐）；🔒 Supabase t4-wk9-1…4
+            { id:"t4-wk9", no:"WK9", title:"复习 + T4 小测", groups:[
+              { name:"复习", ico:"📚", sections:[
+                { id:"t4-wk9-1", n:1, title:"格式复习 · 公务信件 / 报纸文章 / 博客 / 通知 / 网上留言", url:"units/protected/index.html?id=t4-wk9-1", ready:true,
+                  tags:["复习","格式","公务信件","报纸文章","博客","通知","网上留言","评估文"] },
+                { id:"t4-wk9-2", n:2, title:"T4 词汇句型大复习", url:"units/protected/index.html?id=t4-wk9-2", ready:true,
+                  tags:["复习","词卡","选词填空","句型"] }
+              ]},
+              { name:"小测", ico:"📝", sections:[
+                { id:"t4-wk9-3", n:3, title:"T4 小测（50 分）", url:"units/protected/index.html?id=t4-wk9-3", ready:true,
+                  tags:["测验","听力","阅读","电子课本","拼音","词义","句型","语序","俗语"] }
+              ]},
+              { name:"基础字", ico:"🔤", sections:[
+                { id:"t4-wk9-4", n:4, title:"基础字（七）· 最后两个字", url:"units/protected/index.html?id=t4-wk9-4", ready:true,
+                  tags:["大纲生字","基础字","字卡","SLA"] }
+              ]}
             ]}
         ] },
         {
