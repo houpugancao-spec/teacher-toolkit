@@ -687,6 +687,27 @@ window.CATALOG = {
                 { id:"t4-wk1-8", n:8, title:"常用句型表达 · 学校里的环保", url:"units/protected/index.html?id=t4-wk1-8", ready:true,
                   tags:["句型","评估文","不可否认","然而","总的来说","三思而行","俗语","勿以善小而不为"] }
               ]}
+            ]},
+            // 12-22：WK2「学校里的环保 · 完成与测验」（材料 = Text 4 安娜的发言 → 给校长写公务信件·评估文）；🔒 Supabase t4-wk2-1…5
+            { id:"t4-wk2", no:"WK2", title:"学校里的环保 · 完成与测验", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t4-wk2-1", n:1, title:"Text 4 · 安娜谈「每个人带自己的水瓶」", url:"units/protected/index.html?id=t4-wk2-1", ready:true,
+                  tags:["听力","原文填空","跟读","环保","水瓶","演讲稿","记叙文"] }
+              ]},
+              { name:"听写", ico:"✏️", sections:[
+                { id:"t4-wk2-2", n:2, title:"听写 · 学校里的环保", url:"units/protected/index.html?id=t4-wk2-2", ready:true,
+                  tags:["听写","听音选词"] }
+              ]},
+              { name:"写作", ico:"✍️", sections:[
+                { id:"t4-wk2-3", n:3, title:"看材料写作 · 客观评价「每个人带自己的水瓶」", url:"units/protected/index.html?id=t4-wk2-3", ready:true,
+                  tags:["看材料写作","评估文","公务信件","审题","好处和问题","提纲","环保"] },
+                { id:"t4-wk2-4", n:4, title:"范文词句 · 马克给校长的信", url:"units/protected/index.html?id=t4-wk2-4", ready:true,
+                  tags:["范文","评估文","公务信件","不可否认","然而","在……的同时","三思而行","客观","词卡"] }
+              ]},
+              { name:"测验", ico:"📝", sections:[
+                { id:"t4-wk2-5", n:5, title:"基础知识测验 · 学校里的环保", url:"units/protected/index.html?id=t4-wk2-5", ready:true,
+                  tags:["测验","拼音","词义","反义词","关联词","语序"] }
+              ]}
             ]}
         ] },
         {
