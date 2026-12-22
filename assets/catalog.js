@@ -756,6 +756,33 @@ window.CATALOG = {
                 { id:"t4-wk4-5", n:5, title:"基础知识测验 · 绿色出行", url:"units/protected/index.html?id=t4-wk4-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-22：WK5「科技① 手机与网上学习」= 学 + 准备（材料 = 网上留言 → 写博客·评估文）；🔒 Supabase t4-wk5-1…8
+            { id:"t4-wk5", no:"WK5", title:"手机与网上学习", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t4-wk5-1", n:1, title:"Text 1 · 玛丽老师介绍网上学习平台", url:"units/protected/index.html?id=t4-wk5-1", ready:true,
+                  tags:["听力","演讲稿","学习平台","教学视频","登录","词卡","跟读"] },
+                { id:"t4-wk5-2", n:2, title:"Text 2 · 王明和林小雨聊网课", url:"units/protected/index.html?id=t4-wk5-2", ready:true,
+                  tags:["听力","对话","网课","专心","孤单","词卡","跟读"] },
+                { id:"t4-wk5-3", n:3, title:"Text 3 · 马克的语音留言：今天的作业", url:"units/protected/index.html?id=t4-wk5-3", ready:true,
+                  tags:["听力","语音留言","作业","官网","上传","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t4-wk5-4", n:4, title:"你喜欢网上学习吗？", url:"units/protected/index.html?id=t4-wk5-4", ready:true,
+                  tags:["阅读","网上留言","评估文","博客","写作","审题","提纲","好处和问题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t4-wk5-5", n:5, title:"我怎么用手机 · 上课该不该用手机 · 一分钟客观评价", url:"units/protected/index.html?id=t4-wk5-5", ready:true,
+                  tags:["口语","手机","网上学习","客观评价"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t4-wk5-6", n:6, title:"大纲生字 · SL 3 字 + SLA 4 字*", url:"units/protected/index.html?id=t4-wk5-6", ready:true,
+                  tags:["大纲字","字卡","SLA","网络","学习平台"] },
+                { id:"t4-wk5-7", n:7, title:"常用词汇 · 手机与网上学习", url:"units/protected/index.html?id=t4-wk5-7", ready:true,
+                  tags:["词卡","手机","电脑","网络","学习平台","网上学习","评价","选词填空"] },
+                { id:"t4-wk5-8", n:8, title:"常用句型表达 · 手机与网上学习", url:"units/protected/index.html?id=t4-wk5-8", ready:true,
+                  tags:["句型","评估文","不容忽视","优劣共存","显而易见","俗语","双刃剑","温故而知新"] }
+              ]}
             ]}
         ] },
         {
