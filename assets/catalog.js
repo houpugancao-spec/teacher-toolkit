@@ -660,7 +660,35 @@ window.CATALOG = {
               ]}
             ]}
         ] },
-        { id:"y10-t4", no:"T4", title:"第四学期", weeks:[] },
+        { id:"y10-t4", no:"T4", title:"第四学期", weeks:[
+            // 12-22：T4 = 评估文学期（作文 = 给材料，约 150 字）；WK1「环保① 学校里的环保」= 学 + 准备（材料 = 校报采访 → 给校长写公务信件·评估文）；🔒 Supabase t4-wk1-1…8
+            { id:"t4-wk1", no:"WK1", title:"学校里的环保", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t4-wk1-1", n:1, title:"Text 1 · 李老师介绍学校的环保活动", url:"units/protected/index.html?id=t4-wk1-1", ready:true,
+                  tags:["听力","演讲稿","环保","垃圾分类","回收","节约","无垃圾午餐日","词卡","跟读"] },
+                { id:"t4-wk1-2", n:2, title:"Text 2 · 马克和安娜聊「无垃圾午餐日」", url:"units/protected/index.html?id=t4-wk1-2", ready:true,
+                  tags:["听力","对话","无垃圾午餐日","餐盒","塑料袋","好处","问题","词卡","跟读"] },
+                { id:"t4-wk1-3", n:3, title:"Text 3 · 王明的语音留言：环保小组开会改地点", url:"units/protected/index.html?id=t4-wk1-3", ready:true,
+                  tags:["听力","留言","环保小组","开会","征求意见","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t4-wk1-4", n:4, title:"「无垃圾午餐日」的反馈意见", url:"units/protected/index.html?id=t4-wk1-4", ready:true,
+                  tags:["阅读","报纸文章","校报","采访","公务信件","评估文","给材料作文","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t4-wk1-5", n:5, title:"学校的环保 · 说说好处和问题 · 一分钟客观评价", url:"units/protected/index.html?id=t4-wk1-5", ready:true,
+                  tags:["口语","环保","两人对话","好处","问题","客观评价","评估"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t4-wk1-6", n:6, title:"大纲生字 · SL 4 字 + SLA 5 字*", url:"units/protected/index.html?id=t4-wk1-6", ready:true,
+                  tags:["大纲字","字卡","SLA","环保","垃圾","规定","评价"] },
+                { id:"t4-wk1-7", n:7, title:"常用词汇 · 学校里的环保", url:"units/protected/index.html?id=t4-wk1-7", ready:true,
+                  tags:["词卡","环保","垃圾","午饭","节约","学校的规定","评价和意见","改变和习惯","选词填空"] },
+                { id:"t4-wk1-8", n:8, title:"常用句型表达 · 学校里的环保", url:"units/protected/index.html?id=t4-wk1-8", ready:true,
+                  tags:["句型","评估文","不可否认","然而","总的来说","三思而行","俗语","勿以善小而不为"] }
+              ]}
+            ]}
+        ] },
         {
           id:"kongzi", no:"第九课", title:"孔子", topic:"人物·文化",
           overview:"units/kongzi/index.html",      // 课文总览页（《学而不厌》全文朗读+划线词+分节）
