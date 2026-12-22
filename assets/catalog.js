@@ -708,6 +708,33 @@ window.CATALOG = {
                 { id:"t4-wk2-5", n:5, title:"基础知识测验 · 学校里的环保", url:"units/protected/index.html?id=t4-wk2-5", ready:true,
                   tags:["测验","拼音","词义","反义词","关联词","语序"] }
               ]}
+            ]},
+            // 12-22：WK3「环保② 绿色出行」= 学 + 准备（材料 = 调查结果 → 写报纸文章·评估文）；🔒 Supabase t4-wk3-1…8
+            { id:"t4-wk3", no:"WK3", title:"绿色出行", groups:[
+              { name:"听力", ico:"🎧", sections:[
+                { id:"t4-wk3-1", n:1, title:"Text 1 · 张老师介绍「骑车上学周」", url:"units/protected/index.html?id=t4-wk3-1", ready:true,
+                  tags:["听力","演讲稿","骑车上学周","绿色出行","安全","头盔","词卡","跟读"] },
+                { id:"t4-wk3-2", n:2, title:"Text 2 · 马克和安娜商量怎么上学", url:"units/protected/index.html?id=t4-wk3-2", ready:true,
+                  tags:["听力","对话","怎么上学","电车","自行车道","词卡","跟读"] },
+                { id:"t4-wk3-3", n:3, title:"Text 3 · 林小雨的语音留言：北京的共享单车", url:"units/protected/index.html?id=t4-wk3-3", ready:true,
+                  tags:["听力","留言","共享单车","北京","二维码","词卡","跟读"] }
+              ]},
+              { name:"阅读加写作", ico:"📖", sections:[
+                { id:"t4-wk3-4", n:4, title:"我们班同学怎么上学？", url:"units/protected/index.html?id=t4-wk3-4", ready:true,
+                  tags:["阅读","调查结果","报纸文章","评估文","给材料作文","生词","阅读理解","审题"] }
+              ]},
+              { name:"口语", ico:"🗣️", sections:[
+                { id:"t4-wk3-5", n:5, title:"我怎么上学 · 比较两种出行方式 · 一分钟客观评价", url:"units/protected/index.html?id=t4-wk3-5", ready:true,
+                  tags:["口语","怎么上学","出行方式","比较","客观评价","评估"] }
+              ]},
+              { name:"话题基础知识", ico:"🧱", sections:[
+                { id:"t4-wk3-6", n:6, title:"大纲生字 · SL 2 字 + SLA 5 字*", url:"units/protected/index.html?id=t4-wk3-6", ready:true,
+                  tags:["大纲字","字卡","SLA","出行","法律","调查","研究"] },
+                { id:"t4-wk3-7", n:7, title:"常用词汇 · 绿色出行", url:"units/protected/index.html?id=t4-wk3-7", ready:true,
+                  tags:["词卡","绿色出行","出行方式","安全","共享单车","调查和研究","评价","选词填空"] },
+                { id:"t4-wk3-8", n:8, title:"常用句型表达 · 绿色出行", url:"units/protected/index.html?id=t4-wk3-8", ready:true,
+                  tags:["句型","评估文","尽管如此","弊端","显而易见","各有利弊","俗语","千里之行"] }
+              ]}
             ]}
         ] },
         {
