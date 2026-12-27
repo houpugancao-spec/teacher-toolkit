@@ -1190,9 +1190,107 @@ window.CATALOG = {
     },
     {
       id:"y12", name:"Y12",
-      lecture:[],
-      practice:{ "口语":[], "听力":[], "阅读":[], "作文":[], "综合":[] },
-      homework:[], exam:[], other:[]
+      // 2026-12-27 用户定：授课（T1–T3 各 9 周、T4 6 周）/ 基础知识 / 作文题库。内容全部上锁进 Supabase（tier y12）
+      // 周次照 05_Knowledge\2026-12-27_Y12框架草案.md。做好一页：填 url、ready:true，单元也去掉 ready:false；范文全文不上网站，只放范文里的词汇句型等
+      categories:[
+        { id:"lecture", name:"授课",     ico:"📖" },
+        { id:"basics",  name:"基础知识", ico:"🧱" },
+        { id:"essays",  name:"作文题库", ico:"📝" }
+      ],
+      lecture:[
+        { id:"y12-t1", no:"T1", title:"第一学期", topic:"家庭 · 学校 · 社区", weeks:[
+          { id:"y12-t1-wk1", no:"WK1", title:"日常生活与家庭（一）", tags:["口语 GC"], groups:[] },
+          { id:"y12-t1-wk2", no:"WK2", title:"日常生活与家庭（二）", tags:["口语 GC"], groups:[] },
+          { id:"y12-t1-wk3", no:"WK3", title:"学校与学习", tags:["口语 GC"], groups:[] },
+          { id:"y12-t1-wk4", no:"WK4", title:"工作与理想", tags:["口语 GC"], groups:[] },
+          { id:"y12-t1-wk5", no:"WK5", title:"社区、家庭与养老（一）", tags:["听力 1 + 2"], groups:[] },
+          { id:"y12-t1-wk6", no:"WK6", title:"社区、家庭与养老（二）", tags:["听力 3 + 阅读"], groups:[] },
+          { id:"y12-t1-wk7", no:"WK7", title:"社区、家庭与养老（三）", tags:["听力 3 + 阅读"], groups:[] },
+          { id:"y12-t1-wk8", no:"WK8", title:"听力 + 阅读限时练习", tags:[], groups:[] },
+          { id:"y12-t1-wk9", no:"WK9", title:"旅游与跨文化（一）", tags:["记叙文"], groups:[] }
+        ] },
+        { id:"y12-t2", no:"T2", title:"第二学期", topic:"旅游 · 文化 · 科技", weeks:[
+          { id:"y12-t2-wk1", no:"WK1", title:"旅游与跨文化（二）", tags:["记叙文"], groups:[] },
+          { id:"y12-t2-wk2", no:"WK2", title:"中国文化与艺术（一）", tags:["想象文"], groups:[] },
+          { id:"y12-t2-wk3", no:"WK3", title:"中国文化与艺术（二）", tags:["想象文", "说明文"], groups:[] },
+          { id:"y12-t2-wk4", no:"WK4", title:"科技与数字生活（一）", tags:["说明文"], groups:[] },
+          { id:"y12-t2-wk5", no:"WK5", title:"科技与数字生活（二）", tags:["限时写作"], groups:[] },
+          { id:"y12-t2-wk6", no:"WK6", title:"工作与理想（一）", tags:["听力 + 阅读"], groups:[] },
+          { id:"y12-t2-wk7", no:"WK7", title:"工作与理想（二）", tags:["听力 + 阅读"], groups:[] },
+          { id:"y12-t2-wk8", no:"WK8", title:"听力 + 阅读限时练习", tags:[], groups:[] },
+          { id:"y12-t2-wk9", no:"WK9", title:"环保与健康（一）", tags:["评估文"], groups:[] }
+        ] },
+        { id:"y12-t3", no:"T3", title:"第三学期", topic:"环保 · 人工智能 · 社会热点", weeks:[
+          { id:"y12-t3-wk1", no:"WK1", title:"环保与健康（二）", tags:["评估文"], groups:[] },
+          { id:"y12-t3-wk2", no:"WK2", title:"科技与人工智能（一）", tags:["评估文"], groups:[] },
+          { id:"y12-t3-wk3", no:"WK3", title:"科技与人工智能（二）", tags:["说服文"], groups:[] },
+          { id:"y12-t3-wk4", no:"WK4", title:"社会热点（一）", tags:["说服文"], groups:[] },
+          { id:"y12-t3-wk5", no:"WK5", title:"社会热点（二）", tags:["限时写作"], groups:[] },
+          { id:"y12-t3-wk6", no:"WK6", title:"中国文化 · 老传统新做法（一）", tags:["文化讨论"], groups:[] },
+          { id:"y12-t3-wk7", no:"WK7", title:"中国文化 · 老传统新做法（二）", tags:["文化讨论"], groups:[] },
+          { id:"y12-t3-wk8", no:"WK8", title:"中国文化 · 老传统新做法（三）", tags:["文化讨论"], groups:[] },
+          { id:"y12-t3-wk9", no:"WK9", title:"模拟听力", tags:["文化讨论"], groups:[] }
+        ] },
+        { id:"y12-t4", no:"T4", title:"第四学期", topic:"考前练习", weeks:[
+          { id:"y12-t4-wk1", no:"WK1", title:"口试练习（一）", tags:["限时听力", "小作文"], groups:[] },
+          { id:"y12-t4-wk2", no:"WK2", title:"口试练习（二）", tags:["限时听力", "小作文"], groups:[] },
+          { id:"y12-t4-wk3", no:"WK3", title:"整卷限时练习（一）", tags:[], groups:[] },
+          { id:"y12-t4-wk4", no:"WK4", title:"整卷限时练习（二）", tags:[], groups:[] },
+          { id:"y12-t4-wk5", no:"WK5", title:"整卷限时练习（三）", tags:[], groups:[] },
+          { id:"y12-t4-wk6", no:"WK6", title:"考前总复习", tags:[], groups:[] }
+        ] }
+      ],
+      basics:[
+        { id:"y12-ctl", drill:true, plain:true, ready:false, title:"话题词汇句型-听力阅读", url:"", tags:[], sections:[
+          { id:"y12-ctl-01", n:1, title:"社区、家庭与养老", url:"", ready:false },
+          { id:"y12-ctl-02", n:2, title:"科技与数字生活", url:"", ready:false },
+          { id:"y12-ctl-03", n:3, title:"中国文化与艺术", url:"", ready:false },
+          { id:"y12-ctl-04", n:4, title:"学校与学习", url:"", ready:false },
+          { id:"y12-ctl-05", n:5, title:"旅游与跨文化", url:"", ready:false },
+          { id:"y12-ctl-06", n:6, title:"工作与理想", url:"", ready:false },
+          { id:"y12-ctl-07", n:7, title:"健康、运动与环保", url:"", ready:false },
+          { id:"y12-ctl-08", n:8, title:"日常生活、消费与娱乐", url:"", ready:false }
+        ] },
+        { id:"y12-czw", drill:true, plain:true, ready:false, title:"话题词汇句型-作文", url:"", tags:[], sections:[
+          { id:"y12-czw-01", n:1, title:"社区、家庭与养老", url:"", ready:false },
+          { id:"y12-czw-02", n:2, title:"科技与数字生活", url:"", ready:false },
+          { id:"y12-czw-03", n:3, title:"中国文化与艺术", url:"", ready:false },
+          { id:"y12-czw-04", n:4, title:"学校与学习", url:"", ready:false },
+          { id:"y12-czw-05", n:5, title:"旅游与跨文化", url:"", ready:false },
+          { id:"y12-czw-06", n:6, title:"工作与理想", url:"", ready:false },
+          { id:"y12-czw-07", n:7, title:"健康、运动与环保", url:"", ready:false },
+          { id:"y12-czw-08", n:8, title:"日常生活、消费与娱乐", url:"", ready:false }
+        ] },
+        { id:"y12-cky", drill:true, plain:true, ready:false, title:"话题词汇句型-口语", url:"", tags:[], sections:[
+          { id:"y12-cky-01", n:1, title:"个人", url:"", ready:false, group:"GC" },
+          { id:"y12-cky-02", n:2, title:"家庭", url:"", ready:false, group:"GC" },
+          { id:"y12-cky-03", n:3, title:"朋友", url:"", ready:false, group:"GC" },
+          { id:"y12-cky-04", n:4, title:"学校", url:"", ready:false, group:"GC" },
+          { id:"y12-cky-05", n:5, title:"爱好", url:"", ready:false, group:"GC" },
+          { id:"y12-cky-06", n:6, title:"将来打算", url:"", ready:false, group:"GC" },
+          { id:"y12-cky-07", n:7, title:"文化讨论常用词汇句型", url:"", ready:false, group:"文化讨论" }
+        ] },
+        { id:"y12-ksff", drill:true, plain:true, ready:false, title:"考试方法", url:"", tags:[], sections:[
+          { id:"y12-ksff-01", n:1, title:"听力为什么扣分", url:"", ready:false },
+          { id:"y12-ksff-02", n:2, title:"第三题 7 步", url:"", ready:false },
+          { id:"y12-ksff-03", n:3, title:"五种文体的要求", url:"", ready:false }
+        ] }
+      ],
+      essays:[
+        { id:"y12-xzw", drill:true, plain:true, ready:false, title:"小作文", url:"", tags:[], sections:[
+          { id:"y12-xzw-01", n:1, title:"记叙文", url:"", ready:false },
+          { id:"y12-xzw-02", n:2, title:"说明文", url:"", ready:false },
+          { id:"y12-xzw-03", n:3, title:"评估文", url:"", ready:false },
+          { id:"y12-xzw-04", n:4, title:"说服文", url:"", ready:false }
+        ] },
+        { id:"y12-dzw", drill:true, plain:true, ready:false, title:"大作文", url:"", tags:[], sections:[
+          { id:"y12-dzw-01", n:1, title:"记叙文", url:"", ready:false },
+          { id:"y12-dzw-02", n:2, title:"说明文", url:"", ready:false },
+          { id:"y12-dzw-03", n:3, title:"评估文", url:"", ready:false },
+          { id:"y12-dzw-04", n:4, title:"说服文", url:"", ready:false },
+          { id:"y12-dzw-05", n:5, title:"想象文", url:"", ready:false }
+        ] }
+      ]
     }
   ]
 };
