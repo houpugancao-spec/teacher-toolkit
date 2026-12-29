@@ -1211,8 +1211,8 @@ window.CATALOG = {
         ] },
         { id:"y12-t2", no:"T2", title:"第二学期", topic:"旅游 · 文化 · 科技", weeks:[
           { id:"y12-t2-wk1", no:"WK1", title:"旅游与跨文化（二）", tags:["记叙文"], groups:[{"name": "第三题：阅读 + 听力", "ico": "📖", "sections": [{"id": "y12-t2-wk1-1", "n": 1, "title": "第三题 SL · 家里来了一位中国学生", "url": "units/protected/index.html?id=y12-t2-wk1-1", "ready": true, "tags": ["第三题", "阅读", "听力", "SL", "寄宿家庭", "选择题"]}, {"id": "y12-t2-wk1-2", "n": 2, "title": "★ 第三题 SLA · 口袋里的翻译", "url": "units/protected/index.html?id=y12-t2-wk1-2", "ready": true, "tags": ["第三题", "阅读", "听力", "SLA", "翻译软件", "选择题"]}]}, {"name": "大作文", "ico": "📝", "sections": [{"id": "y12-t2-wk1-3", "n": 3, "title": "大作文 SL · 写细、结尾和修改", "url": "units/protected/index.html?id=y12-t2-wk1-3", "ready": true, "tags": ["大作文", "记叙文", "邮件", "日记", "SL", "选择题"]}, {"id": "y12-t2-wk1-4", "n": 4, "title": "★ 大作文 SLA · 写细、结尾和修改", "url": "units/protected/index.html?id=y12-t2-wk1-4", "ready": true, "tags": ["大作文", "记叙文", "博客", "邮件", "SLA", "选择题"]}]}] },
-          { id:"y12-t2-wk2", no:"WK2", title:"中国文化与艺术（一）", tags:["想象文"], groups:[] },
-          { id:"y12-t2-wk3", no:"WK3", title:"中国文化与艺术（二）", tags:["想象文", "说明文"], groups:[] },
+          { id:"y12-t2-wk2", no:"WK2", title:"中国文化与艺术（一）", tags:["想象文"], groups:[{"name": "听力", "ico": "🎧", "sections": [{"id": "y12-t2-wk2-1", "n": 1, "title": "听力 SL · Part A + B", "url": "units/protected/index.html?id=y12-t2-wk2-1", "ready": true, "tags": ["听力", "SL", "换一个节目", "我和书法", "选择题"]}, {"id": "y12-t2-wk2-2", "n": 2, "title": "★ 听力 SLA · Part A + B", "url": "units/protected/index.html?id=y12-t2-wk2-2", "ready": true, "tags": ["听力", "SLA", "灯笼店要不要变", "博物馆里的年轻人", "选择题"]}]}, {"name": "大作文", "ico": "📝", "sections": [{"id": "y12-t2-wk2-3", "n": 3, "title": "想象文 SL · 从真事走进想象", "url": "units/protected/index.html?id=y12-t2-wk2-3", "ready": true, "tags": ["大作文", "想象文", "看图编故事", "SL", "选择题"]}, {"id": "y12-t2-wk2-4", "n": 4, "title": "★ 想象文 SLA · 从真事走进想象", "url": "units/protected/index.html?id=y12-t2-wk2-4", "ready": true, "tags": ["大作文", "想象文", "改写", "SLA", "选择题"]}]}] },
+          { id:"y12-t2-wk3", no:"WK3", title:"中国文化与艺术（二）", tags:["说明文"], groups:[] },
           { id:"y12-t2-wk4", no:"WK4", title:"科技与数字生活（一）", tags:["说明文"], groups:[] },
           { id:"y12-t2-wk5", no:"WK5", title:"科技与数字生活（二）", tags:["限时写作"], groups:[] },
           { id:"y12-t2-wk6", no:"WK6", title:"工作与理想（一）", tags:["听力 + 阅读"], groups:[] },
@@ -1244,7 +1244,7 @@ window.CATALOG = {
         { id:"y12-ctl", drill:true, plain:true, title:"话题词汇句型-听力阅读", url:"", tags:[], sections:[
           { id:"y12-ctl-01", n:1, title:"社区、家庭与养老", url:"units/protected/index.html?id=y12-ctl-01", ready:true },
           { id:"y12-ctl-02", n:2, title:"科技与数字生活", url:"", ready:false },
-          { id:"y12-ctl-03", n:3, title:"中国文化与艺术", url:"", ready:false },
+          { id:"y12-ctl-03", n:3, title:"中国文化与艺术", url:"units/protected/index.html?id=y12-ctl-03", ready:true },
           { id:"y12-ctl-04", n:4, title:"学校与学习", url:"", ready:false },
           { id:"y12-ctl-05", n:5, title:"旅游与跨文化", url:"units/protected/index.html?id=y12-ctl-05", ready:true },
           { id:"y12-ctl-06", n:6, title:"工作与理想", url:"", ready:false },
@@ -1254,7 +1254,7 @@ window.CATALOG = {
         { id:"y12-czw", drill:true, plain:true, title:"话题词汇句型-作文", url:"", tags:[], sections:[
           { id:"y12-czw-01", n:1, title:"社区、家庭与养老", url:"units/protected/index.html?id=y12-czw-01", ready:true },
           { id:"y12-czw-02", n:2, title:"科技与数字生活", url:"", ready:false },
-          { id:"y12-czw-03", n:3, title:"中国文化与艺术", url:"", ready:false },
+          { id:"y12-czw-03", n:3, title:"中国文化与艺术", url:"units/protected/index.html?id=y12-czw-03", ready:true },
           { id:"y12-czw-04", n:4, title:"学校与学习", url:"", ready:false },
           { id:"y12-czw-05", n:5, title:"旅游与跨文化", url:"units/protected/index.html?id=y12-czw-05", ready:true },
           { id:"y12-czw-06", n:6, title:"工作与理想", url:"", ready:false },
