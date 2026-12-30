@@ -1218,7 +1218,7 @@ window.CATALOG = {
           { id:"y12-t2-wk6", no:"WK6", title:"工作与理想（一）", tags:["听力 + 阅读"], groups:[{"name": "听力", "ico": "🎧", "sections": [{"id": "y12-t2-wk6-1", "n": 1, "title": "听力 SL · Part A + B", "url": "units/protected/index.html?id=y12-t2-wk6-1", "ready": true, "tags": ["听力", "SL", "换一个班", "在电视台实习的一个星期", "选择题"]}, {"id": "y12-t2-wk6-2", "n": 2, "title": "★ 听力 SLA · Part A + B", "url": "units/protected/index.html?id=y12-t2-wk6-2", "ready": true, "tags": ["听力", "SLA", "儿子想接爸爸的面馆", "安静的咖啡馆", "选择题"]}]}, {"name": "第三题：阅读 + 听力", "ico": "📖", "sections": [{"id": "y12-t2-wk6-3", "n": 3, "title": "第三题 SL · 一瓶果酱，一辆自行车", "url": "units/protected/index.html?id=y12-t2-wk6-3", "ready": true, "tags": ["第三题", "阅读", "听力", "SL", "选择题"]}, {"id": "y12-t2-wk6-4", "n": 4, "title": "★ 第三题 SLA · 天亮以前", "url": "units/protected/index.html?id=y12-t2-wk6-4", "ready": true, "tags": ["第三题", "阅读", "听力", "SLA", "选择题"]}]}, {"name": "错题再练", "ico": "🎯", "sections": [{"id": "y12-t2-wk6-5", "n": 5, "title": "听得准，写完整", "url": "units/protected/index.html?id=y12-t2-wk6-5", "ready": true, "tags": ["听力", "一句话听力", "限定词", "归纳", "SL", "SLA", "选择题"]}]}] },
           { id:"y12-t2-wk7", no:"WK7", title:"工作与理想（二）", tags:["听力 + 阅读"], groups:[{"name": "综合题", "ico": "🧩", "sections": [{"id": "y12-t2-wk7-1", "n": 1, "title": "综合题：好处和原因 + 译得准", "url": "units/protected/index.html?id=y12-t2-wk7-1", "ready": true, "tags": ["第三题", "综合题", "归纳", "翻译", "SL", "SLA", "选择题"]}]}] },
           { id:"y12-t2-wk8", no:"WK8", title:"听力 + 阅读限时练习", tags:[], groups:[{"name": "错题再练", "ico": "🎧", "sections": [{"id": "y12-t2-wk8-1", "n": 1, "title": "听得懂，译得准", "url": "units/protected/index.html?id=y12-t2-wk8-1", "ready": true, "tags": ["听力", "词卡", "限定词", "翻译", "选择题", "SL", "SLA"]}]}] },
-          { id:"y12-t2-wk9", no:"WK9", title:"环保与健康（一）", tags:["评估文"], groups:[] }
+          { id:"y12-t2-wk9", no:"WK9", title:"环保与健康（一）", tags:["评估文"], groups:[{"name": "听力", "ico": "🎧", "sections": [{"id": "y12-t2-wk9-1", "n": 1, "title": "听力 SL · Part A + B", "url": "units/protected/index.html?id=y12-t2-wk9-1", "ready": true, "tags": ["听力", "SL", "一起去跑步", "海边的星期六早晨", "选择题"]}, {"id": "y12-t2-wk9-2", "n": 2, "title": "★ 听力 SLA · Part A + B", "url": "units/protected/index.html?id=y12-t2-wk9-2", "ready": true, "tags": ["听力", "SLA", "女儿想吃素", "关灯的小镇", "选择题"]}]}, {"name": "小作文", "ico": "✍️", "sections": [{"id": "y12-t2-wk9-3", "n": 3, "title": "评估文 SL · 好处和问题", "url": "units/protected/index.html?id=y12-t2-wk9-3", "ready": true, "tags": ["小作文", "评估文", "报告", "校报文章", "SL", "选择题"]}, {"id": "y12-t2-wk9-4", "n": 4, "title": "★ 评估文 SLA · 利与弊", "url": "units/protected/index.html?id=y12-t2-wk9-4", "ready": true, "tags": ["小作文", "评估文", "博客", "SLA", "选择题"]}]}] }
         ] },
         { id:"y12-t3", no:"T3", title:"第三学期", topic:"环保 · 人工智能 · 社会热点", weeks:[
           { id:"y12-t3-wk1", no:"WK1", title:"环保与健康（二）", tags:["评估文"], groups:[] },
@@ -1248,7 +1248,7 @@ window.CATALOG = {
           { id:"y12-ctl-04", n:4, title:"学校与学习", url:"", ready:false },
           { id:"y12-ctl-05", n:5, title:"旅游与跨文化", url:"units/protected/index.html?id=y12-ctl-05", ready:true },
           { id:"y12-ctl-06", n:6, title:"工作与理想", url:"units/protected/index.html?id=y12-ctl-06", ready:true },
-          { id:"y12-ctl-07", n:7, title:"健康、运动与环保", url:"", ready:false },
+          { id:"y12-ctl-07", n:7, title:"环保与健康", url:"units/protected/index.html?id=y12-ctl-07", ready:true },
           { id:"y12-ctl-08", n:8, title:"日常生活、消费与娱乐", url:"", ready:false }
         ] },
         { id:"y12-czw", drill:true, plain:true, title:"话题词汇句型-作文", url:"", tags:[], sections:[
@@ -1258,7 +1258,7 @@ window.CATALOG = {
           { id:"y12-czw-04", n:4, title:"学校与学习", url:"", ready:false },
           { id:"y12-czw-05", n:5, title:"旅游与跨文化", url:"units/protected/index.html?id=y12-czw-05", ready:true },
           { id:"y12-czw-06", n:6, title:"工作与理想", url:"", ready:false },
-          { id:"y12-czw-07", n:7, title:"健康、运动与环保", url:"", ready:false },
+          { id:"y12-czw-07", n:7, title:"环保与健康", url:"", ready:false },
           { id:"y12-czw-08", n:8, title:"日常生活、消费与娱乐", url:"", ready:false }
         ] },
         { id:"y12-cky", drill:true, plain:true, title:"话题词汇句型-口语", url:"", tags:[], sections:[
