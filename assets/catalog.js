@@ -1221,7 +1221,7 @@ window.CATALOG = {
           { id:"y12-t2-wk9", no:"WK9", title:"环保与健康（一）", tags:["评估文"], groups:[{"name": "听力", "ico": "🎧", "sections": [{"id": "y12-t2-wk9-1", "n": 1, "title": "听力 SL · Part A + B", "url": "units/protected/index.html?id=y12-t2-wk9-1", "ready": true, "tags": ["听力", "SL", "一起去跑步", "海边的星期六早晨", "选择题"]}, {"id": "y12-t2-wk9-2", "n": 2, "title": "★ 听力 SLA · Part A + B", "url": "units/protected/index.html?id=y12-t2-wk9-2", "ready": true, "tags": ["听力", "SLA", "女儿想吃素", "关灯的小镇", "选择题"]}]}, {"name": "小作文", "ico": "✍️", "sections": [{"id": "y12-t2-wk9-3", "n": 3, "title": "评估文 SL · 好处和问题", "url": "units/protected/index.html?id=y12-t2-wk9-3", "ready": true, "tags": ["小作文", "评估文", "报告", "校报文章", "SL", "选择题"]}, {"id": "y12-t2-wk9-4", "n": 4, "title": "★ 评估文 SLA · 利与弊", "url": "units/protected/index.html?id=y12-t2-wk9-4", "ready": true, "tags": ["小作文", "评估文", "博客", "SLA", "选择题"]}]}] }
         ] },
         { id:"y12-t3", no:"T3", title:"第三学期", topic:"环保 · 人工智能 · 社会热点", weeks:[
-          { id:"y12-t3-wk1", no:"WK1", title:"环保与健康（二）", tags:["评估文"], groups:[] },
+          { id:"y12-t3-wk1", no:"WK1", title:"环保与健康（二）", tags:["评估文"], groups:[{"name": "第三题：阅读 + 听力", "ico": "📖", "sections": [{"id": "y12-t3-wk1-1", "n": 1, "title": "第三题 SL · 歪胡萝卜", "url": "units/protected/index.html?id=y12-t3-wk1-1", "ready": true, "tags": ["第三题", "阅读", "听力", "SL", "食物浪费", "原因", "选择题"]}, {"id": "y12-t3-wk1-2", "n": 2, "title": "★ 第三题 SLA · 一件 T 恤的代价", "url": "units/protected/index.html?id=y12-t3-wk1-2", "ready": true, "tags": ["第三题", "阅读", "听力", "SLA", "快时尚", "假如", "选择题"]}]}, {"name": "大作文", "ico": "📝", "sections": [{"id": "y12-t3-wk1-3", "n": 3, "title": "评估文 SL · 自己想内容，新旧比较", "url": "units/protected/index.html?id=y12-t3-wk1-3", "ready": true, "tags": ["大作文", "评估文", "博客", "信", "SL", "选择题"]}, {"id": "y12-t3-wk1-4", "n": 4, "title": "★ 评估文 SLA · 自己想内容，新旧比较", "url": "units/protected/index.html?id=y12-t3-wk1-4", "ready": true, "tags": ["大作文", "评估文", "博客", "报告", "SLA", "选择题"]}]}] },
           { id:"y12-t3-wk2", no:"WK2", title:"科技与人工智能（一）", tags:["评估文"], groups:[] },
           { id:"y12-t3-wk3", no:"WK3", title:"科技与人工智能（二）", tags:["说服文"], groups:[] },
           { id:"y12-t3-wk4", no:"WK4", title:"社会热点（一）", tags:["说服文"], groups:[] },
@@ -1258,7 +1258,7 @@ window.CATALOG = {
           { id:"y12-czw-04", n:4, title:"学校与学习", url:"", ready:false },
           { id:"y12-czw-05", n:5, title:"旅游与跨文化", url:"units/protected/index.html?id=y12-czw-05", ready:true },
           { id:"y12-czw-06", n:6, title:"工作与理想", url:"", ready:false },
-          { id:"y12-czw-07", n:7, title:"环保与健康", url:"", ready:false },
+          { id:"y12-czw-07", n:7, title:"环保与健康", url:"units/protected/index.html?id=y12-czw-07", ready:true },
           { id:"y12-czw-08", n:8, title:"日常生活、消费与娱乐", url:"", ready:false }
         ] },
         { id:"y12-cky", drill:true, plain:true, title:"话题词汇句型-口语", url:"", tags:[], sections:[
