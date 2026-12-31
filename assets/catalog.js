@@ -1233,7 +1233,7 @@ window.CATALOG = {
         ] },
         { id:"y12-t4", no:"T4", title:"第四学期", topic:"考前练习", weeks:[
           { id:"y12-t4-wk1", no:"WK1", title:"口试练习（一）", tags:["限时听力", "小作文"], groups:[{"name": "听力", "ico": "🎧", "sections": [{"id": "y12-t4-wk1-1", "n": 1, "title": "听得懂、译得准", "url": "units/protected/index.html?id=y12-t4-wk1-1", "ready": true, "tags": ["听力", "一句话听力", "计划变了", "时间", "小词", "SL", "SLA", "选择题"]}]}, {"name": "口语", "ico": "🗣️", "sections": [{"id": "y12-t4-wk1-2", "n": 2, "title": "口试练习（一）从对话接到讨论", "url": "units/protected/index.html?id=y12-t4-wk1-2", "ready": true, "tags": ["口语", "示范对话", "比较题", "饺子", "汉服", "SL", "SLA", "选择题"]}]}, {"name": "小作文", "ico": "✍️", "sections": [{"id": "y12-t4-wk1-3", "n": 3, "title": "说服文 SL · 用材料劝人", "url": "units/protected/index.html?id=y12-t4-wk1-3", "ready": true, "tags": ["小作文", "说服文", "信", "图表", "SL", "选择题"]}, {"id": "y12-t4-wk1-4", "n": 4, "title": "★ 说服文 SLA · 从材料里挑好处", "url": "units/protected/index.html?id=y12-t4-wk1-4", "ready": true, "tags": ["小作文", "说服文", "邮件", "SLA", "选择题"]}]}] },
-          { id:"y12-t4-wk2", no:"WK2", title:"口试练习（二）", tags:["限时听力", "小作文"], groups:[] },
+          { id:"y12-t4-wk2", no:"WK2", title:"口试练习（二）", tags:["限时听力", "小作文"], groups:[{"name": "听力", "ico": "🎧", "sections": [{"id": "y12-t4-wk2-1", "n": 1, "title": "听得懂、译得准（二）", "url": "units/protected/index.html?id=y12-t4-wk2-1", "ready": true, "tags": ["听力", "一句话听力", "原因", "大数字", "熟语", "SL", "SLA", "选择题"]}]}, {"name": "口语", "ico": "🗣️", "sections": [{"id": "y12-t4-wk2-2", "n": 2, "title": "口试练习（二）一个题目往深里说", "url": "units/protected/index.html?id=y12-t4-wk2-2", "ready": true, "tags": ["口语", "示范对话", "学校乐队", "篮球队", "SL", "SLA", "选择题"]}]}, {"name": "小作文", "ico": "✍️", "sections": [{"id": "y12-t4-wk2-3", "n": 3, "title": "评估文 SL · 分好处和问题", "url": "units/protected/index.html?id=y12-t4-wk2-3", "ready": true, "tags": ["小作文", "评估文", "文章", "客观", "SL", "选择题"]}, {"id": "y12-t4-wk2-4", "n": 4, "title": "★ 评估文 SLA · 看博客和图表", "url": "units/protected/index.html?id=y12-t4-wk2-4", "ready": true, "tags": ["小作文", "评估文", "文章", "图表", "SLA", "选择题"]}]}, {"name": "大作文", "ico": "📝", "sections": [{"id": "y12-t4-wk2-5", "n": 5, "title": "★ 说服文 SLA · 找题眼", "url": "units/protected/index.html?id=y12-t4-wk2-5", "ready": true, "tags": ["大作文", "说服文", "演讲稿", "SLA", "选择题"]}]}] },
           { id:"y12-t4-wk3", no:"WK3", title:"整卷限时练习（一）", tags:[], groups:[] },
           { id:"y12-t4-wk4", no:"WK4", title:"整卷限时练习（二）", tags:[], groups:[] },
           { id:"y12-t4-wk5", no:"WK5", title:"整卷限时练习（三）", tags:[], groups:[] },
@@ -1257,9 +1257,9 @@ window.CATALOG = {
           { id:"y12-czw-03", n:3, title:"中国文化与艺术", url:"units/protected/index.html?id=y12-czw-03", ready:true },
           { id:"y12-czw-04", n:4, title:"学校与学习", url:"", ready:false },
           { id:"y12-czw-05", n:5, title:"旅游与跨文化", url:"units/protected/index.html?id=y12-czw-05", ready:true },
-          { id:"y12-czw-06", n:6, title:"工作与理想", url:"", ready:false },
+          { id:"y12-czw-06", n:6, title:"工作与理想", url:"units/protected/index.html?id=y12-czw-06", ready:true },
           { id:"y12-czw-07", n:7, title:"环保与健康", url:"units/protected/index.html?id=y12-czw-07", ready:true },
-          { id:"y12-czw-08", n:8, title:"日常生活、消费与娱乐", url:"", ready:false }
+          { id:"y12-czw-08", n:8, title:"日常生活、消费与娱乐", url:"units/protected/index.html?id=y12-czw-08", ready:true }
         ] },
         { id:"y12-cky", drill:true, plain:true, title:"话题词汇句型-口语", url:"", tags:[], sections:[
           { id:"y12-cky-01", n:1, title:"个人", url:"units/protected/index.html?id=y12-cky-01", ready:true, group:"GC" },
