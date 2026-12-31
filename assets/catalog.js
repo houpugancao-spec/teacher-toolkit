@@ -1232,7 +1232,7 @@ window.CATALOG = {
           { id:"y12-t3-wk9", no:"WK9", title:"模拟听力", tags:["文化讨论"], groups:[] }
         ] },
         { id:"y12-t4", no:"T4", title:"第四学期", topic:"考前练习", weeks:[
-          { id:"y12-t4-wk1", no:"WK1", title:"口试练习（一）", tags:["限时听力", "小作文"], groups:[] },
+          { id:"y12-t4-wk1", no:"WK1", title:"口试练习（一）", tags:["限时听力", "小作文"], groups:[{"name": "听力", "ico": "🎧", "sections": [{"id": "y12-t4-wk1-1", "n": 1, "title": "听得懂、译得准", "url": "units/protected/index.html?id=y12-t4-wk1-1", "ready": true, "tags": ["听力", "一句话听力", "计划变了", "时间", "小词", "SL", "SLA", "选择题"]}]}, {"name": "口语", "ico": "🗣️", "sections": [{"id": "y12-t4-wk1-2", "n": 2, "title": "口试练习（一）从对话接到讨论", "url": "units/protected/index.html?id=y12-t4-wk1-2", "ready": true, "tags": ["口语", "示范对话", "比较题", "饺子", "汉服", "SL", "SLA", "选择题"]}]}, {"name": "小作文", "ico": "✍️", "sections": [{"id": "y12-t4-wk1-3", "n": 3, "title": "说服文 SL · 用材料劝人", "url": "units/protected/index.html?id=y12-t4-wk1-3", "ready": true, "tags": ["小作文", "说服文", "信", "图表", "SL", "选择题"]}, {"id": "y12-t4-wk1-4", "n": 4, "title": "★ 说服文 SLA · 从材料里挑好处", "url": "units/protected/index.html?id=y12-t4-wk1-4", "ready": true, "tags": ["小作文", "说服文", "邮件", "SLA", "选择题"]}]}] },
           { id:"y12-t4-wk2", no:"WK2", title:"口试练习（二）", tags:["限时听力", "小作文"], groups:[] },
           { id:"y12-t4-wk3", no:"WK3", title:"整卷限时练习（一）", tags:[], groups:[] },
           { id:"y12-t4-wk4", no:"WK4", title:"整卷限时练习（二）", tags:[], groups:[] },
